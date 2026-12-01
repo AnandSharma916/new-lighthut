@@ -1051,6 +1051,14 @@ export const deleteProduct = async (req, res, next) => {
     const product = await Product.findById(req.params.id);
 
     if (!product) {
+      const catalogItem = await CatalogItem.findByIdAndDelete(req.params.id);
+      if (catalogItem) {
+        clearCatalogCache();
+        return res.status(200).json({
+          success: true,
+          message: 'Product deleted successfully.',
+        });
+      }
       return res.status(404).json({
         success: false,
         message: 'Product not found.',

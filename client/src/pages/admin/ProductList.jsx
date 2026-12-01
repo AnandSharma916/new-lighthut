@@ -681,7 +681,13 @@ export const ProductList = () => {
         await loadProducts();
       }
     } catch (err) {
-      addToast('Failed to delete product.', 'error');
+      const msg = err?.response?.data?.message || 'Failed to delete product.';
+      addToast(msg, 'error');
+      if (err?.response?.status === 404) {
+        setDeleteModalOpen(false);
+        setProductToDelete(null);
+        await loadProducts();
+      }
     } finally {
       setActionLoading(false);
     }
