@@ -36,25 +36,25 @@ export const About = () => {
 
   const tradeProjectImages = [
     {
-      url: '/hero-double-height.jpg',
+      url: '/hero-double-height.webp',
       title: 'Grand Duplex Atrium',
       sub: 'Custom 16-foot spiral crystal cascade',
       badge: 'Duplex Atrium',
     },
     {
-      url: '/hero-chandelier.jpg',
+      url: '/hero-chandelier.webp',
       title: 'Royal Palace Residence',
       sub: 'Imperial 24K gold tiered crystal chandelier',
       badge: 'Heritage Villa',
     },
     {
-      url: '/hero-pendant.jpg',
+      url: '/hero-pendant.webp',
       title: 'Penthouse Dining Room',
       sub: 'Mouth-blown organic glass pendant cluster',
       badge: 'Modern Dining',
     },
     {
-      url: '/hero-wall-lamp.jpg',
+      url: '/hero-wall-lamp.webp',
       title: 'Acoustic Lounge Wall',
       sub: 'Bi-directional solid brass sconces',
       badge: 'Wall Lighting',
@@ -171,10 +171,10 @@ export const About = () => {
         {/* Architectural Workshop & Showroom Background — Ultra Bright & High Definition */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/showroom-hero-hd.jpg"
+            src="/showroom-hero-hd.webp"
             onError={(e) => {
               e.currentTarget.onerror = null;
-              e.currentTarget.src = '/craft-main.jpg';
+              e.currentTarget.src = '/craft-main.webp';
             }}
             alt="Heritage & Architectural Vision - LightHut Flagship Showroom"
             loading="eager"
@@ -207,10 +207,10 @@ export const About = () => {
           <div className="lg:col-span-6 relative">
             <div className="rounded-3xl overflow-hidden border border-neutral-200 shadow-xl aspect-[4/3] bg-neutral-100 group">
               <img
-                src="/philosophy-grand-chandelier.jpg"
+                src="/philosophy-grand-chandelier.webp"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/craft-main.jpg';
+                  e.currentTarget.src = '/craft-main.webp';
                 }}
                 alt="Light-Hut Luxury Grand Chandelier Gallery"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -420,7 +420,7 @@ export const About = () => {
                 src={tradeProjectImages[activeProjectImg].url}
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/craft-main.jpg';
+                  e.currentTarget.src = '/craft-main.webp';
                 }}
                 alt={tradeProjectImages[activeProjectImg].title}
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 brightness-105"
@@ -818,7 +818,7 @@ export const About = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="group rounded-2xl overflow-hidden border border-neutral-200 shadow-md aspect-[4/3] bg-neutral-100 relative">
             <img
-              src="/showroom-hero-hd.jpg"
+              src="/showroom-hero-hd.webp"
               alt="LightHut Flagship Showroom Display"
               loading="lazy"
               className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 brightness-105"
@@ -831,7 +831,7 @@ export const About = () => {
 
           <div className="group rounded-2xl overflow-hidden border border-neutral-200 shadow-md aspect-[4/3] bg-neutral-100 relative">
             <img
-              src="/hero-double-height.jpg"
+              src="/hero-double-height.webp"
               alt="Grand Duplex Atrium Chandelier"
               loading="lazy"
               className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 brightness-105"
@@ -844,7 +844,7 @@ export const About = () => {
 
           <div className="group rounded-2xl overflow-hidden border border-neutral-200 shadow-md aspect-[4/3] bg-neutral-100 relative">
             <img
-              src="/hero-chandelier.jpg"
+              src="/hero-chandelier.webp"
               alt="Royal Palace Imperial Chandelier"
               loading="lazy"
               className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 brightness-105"
@@ -857,7 +857,7 @@ export const About = () => {
 
           <div className="group rounded-2xl overflow-hidden border border-neutral-200 shadow-md aspect-[4/3] bg-neutral-100 relative">
             <img
-              src="/hero-pendant.jpg"
+              src="/hero-pendant.webp"
               alt="Penthouse Dining Table Suspension"
               loading="lazy"
               className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 brightness-105"
@@ -870,7 +870,7 @@ export const About = () => {
 
           <div className="group rounded-2xl overflow-hidden border border-neutral-200 shadow-md aspect-[4/3] bg-neutral-100 relative">
             <img
-              src="/craft-detail.jpg"
+              src="/craft-detail.webp"
               alt="K9 Optical Crystal Setting"
               loading="lazy"
               className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 brightness-105"
@@ -883,7 +883,7 @@ export const About = () => {
 
           <div className="group rounded-2xl overflow-hidden border border-neutral-200 shadow-md aspect-[4/3] bg-neutral-100 relative">
             <img
-              src="/hero-wall-lamp.jpg"
+              src="/hero-wall-lamp.webp"
               alt="Architectural Acoustic Wall Sconce"
               loading="lazy"
               className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700 brightness-105"

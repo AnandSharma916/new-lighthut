@@ -47,10 +47,10 @@ export const AboutSection = ({ section }) => {
             {/* Main Flagship Showroom Image */}
             <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-neutral-900 aspect-[4/3] sm:aspect-[14/11] border border-neutral-200 group">
               <img loading="lazy" decoding="async"
-                src="/philosophy-grand-chandelier.jpg"
+                src="/philosophy-grand-chandelier.webp"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
-                  e.currentTarget.src = '/craft-main.jpg';
+                  e.currentTarget.src = '/craft-main.webp';
                 }}
                 alt="Light-Hut Flagship Lighting Gallery"
                 className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-1000 ease-out"
@@ -76,10 +76,10 @@ export const AboutSection = ({ section }) => {
             >
               <div className="relative aspect-[4/3] overflow-hidden">
                 <img loading="lazy" decoding="async"
-                  src="/craft-detail.jpg"
+                  src="/craft-detail.webp"
                   onError={(e) => {
                     e.currentTarget.onerror = null;
-                    e.currentTarget.src = '/craft-main.jpg';
+                    e.currentTarget.src = '/craft-main.webp';
                   }}
                   alt="Handcrafted Artisan Assembly"
                   className="w-full h-full object-cover object-center transform group-hover/detail:scale-108 transition-transform duration-700 ease-out"

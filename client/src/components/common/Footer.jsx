@@ -34,11 +34,9 @@ export const Footer = () => {
         {/* Background Architectural Wall with Glowing Sconces & Climbing Ivy */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/above-footer-bg.jpg"
-            loading="lazy"
-            decoding="async"
+            src="/above-footer-bg.webp"
             onError={(e) => {
-              e.target.src = '/showroom-hero-hd.jpg';
+              e.target.src = '/showroom-hero-hd.webp';
             }}
             alt="Architectural Lighting Wall"
             className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.05]"
@@ -58,10 +56,10 @@ export const Footer = () => {
                 <div className="flex items-center">
                   <div className="px-3.5 py-2 rounded-xl bg-white shadow-sm flex items-center justify-center shrink-0">
                     <img
-                      src={settings?.logo || '/categories/logo.png'}
+                      src={settings?.logo || '/categories/logo.webp'}
                       onError={(e) => {
                         e.currentTarget.onerror = null;
-                        e.currentTarget.src = '/logo.png';
+                        e.currentTarget.src = '/logo.webp';
                       }}
                       alt="LightHut Decorative Solutions"
                       className="h-10 sm:h-11 w-auto object-contain"
@@ -117,10 +115,10 @@ export const Footer = () => {
               <Link to="/" className="inline-flex items-center group">
                 <div className="px-3.5 py-2 rounded-xl bg-white shadow-sm flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
                   <img
-                    src={settings?.logo || '/categories/logo.png'}
+                    src={settings?.logo || '/categories/logo.webp'}
                     onError={(e) => {
                       e.currentTarget.onerror = null;
-                      e.currentTarget.src = '/logo.png';
+                      e.currentTarget.src = '/logo.webp';
                     }}
                     alt="LightHut Decorative Solutions"
                     className="h-10 sm:h-11 w-auto object-contain"

@@ -30,17 +30,17 @@ import {
 } from '../../utils/imageCompressor';
 
 const PRESET_MEDIA_OPTIONS = [
-  { label: 'LH-218GL Gate Lamp (/products/gate-lamp/lh-218-gate-outdoor-gate-lamp.jpg)', url: '/products/gate-lamp/lh-218-gate-outdoor-gate-lamp.jpg' },
-  { label: 'LH-812/1L Hanging Lamp (/products/led-hanging-lamp/lh-812-1l-3l-led-hanging-lamp.jpg)', url: '/products/led-hanging-lamp/lh-812-1l-3l-led-hanging-lamp.jpg' },
-  { label: 'Chandelier Default (/categories/chandelier.jpg)', url: '/categories/chandelier.jpg' },
+  { label: 'LH-218GL Gate Lamp (/products/gate-lamp/lh-218-gate-outdoor-gate-lamp.jpg)', url: '/products/gate-lamp/lh-218-gate-outdoor-gate-lamp.webp' },
+  { label: 'LH-812/1L Hanging Lamp (/products/led-hanging-lamp/lh-812-1l-3l-led-hanging-lamp.jpg)', url: '/products/led-hanging-lamp/lh-812-1l-3l-led-hanging-lamp.webp' },
+  { label: 'Chandelier Default (/categories/chandelier.jpg)', url: '/categories/chandelier.webp' },
   { label: 'Wall Light Default (/categories/wall.jpg)', url: '/categories/wall.jpg' },
   { label: 'Ceiling Light Default (/categories/ceiling.jpg)', url: '/categories/ceiling.jpg' },
   { label: 'Outdoor Light Default (/categories/outdoor.jpg)', url: '/categories/outdoor.jpg' },
   { label: 'Commercial Light Default (/categories/commercial.jpg)', url: '/categories/commercial.jpg' },
   { label: 'Pendant / Hanging Light (/categories/hanging.jpg)', url: '/categories/hanging.jpg' },
-  { label: 'Grand Palace Staircase Chandelier (/philosophy-grand-chandelier.jpg)', url: '/philosophy-grand-chandelier.jpg' },
-  { label: 'Craft Workshop (/craft-main.jpg)', url: '/craft-main.jpg' },
-  { label: 'Showroom Hero Gallery (/showroom-hero-hd.jpg)', url: '/showroom-hero-hd.jpg' },
+  { label: 'Grand Palace Staircase Chandelier (/philosophy-grand-chandelier.jpg)', url: '/philosophy-grand-chandelier.webp' },
+  { label: 'Craft Workshop (/craft-main.jpg)', url: '/craft-main.webp' },
+  { label: 'Showroom Hero Gallery (/showroom-hero-hd.jpg)', url: '/showroom-hero-hd.webp' },
 ];
 
 export const ProductForm = () => {

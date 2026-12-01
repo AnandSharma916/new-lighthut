@@ -32,41 +32,41 @@ import { NEUTRAL_FALLBACK_IMAGE } from '../../utils/imageCompressor';
 import { MASTER_PRODUCTS } from '../../data/catalogData';
 
 const CATEGORY_BANNER_MAP = {
-  chandelier: '/hero-chandelier.jpg',
-  'classic-chandelier': '/hero-chandelier.jpg',
-  'led-chandelier': '/hero-chandelier.jpg',
-  'e14-chandelier': '/categories/chandelier.jpg',
-  'profile-chandelier': '/hero-chandelier.jpg',
-  'glass-chandelier': '/hero-chandelier.jpg',
-  'italian-chandelier': '/categories/chandelier.jpg',
-  'modern-chandelier': '/hero-chandelier.jpg',
-  'antique-chandelier': '/categories/chandelier.jpg',
-  'fan-chandelier': '/hero-chandelier.jpg',
-  'ceiling-chandelier': '/categories/chandelier.jpg',
-  'double-height': '/hero-double-height.jpg',
-  'crystal-chandelier': '/hero-double-height.jpg',
-  'modern-double-height-chandelier': '/hero-double-height.jpg',
-  'pendant-lamp': '/hero-pendant.jpg',
-  'led-hanging-lamp': '/hero-pendant.jpg',
-  'classic-hanging-lamp': '/categories/pendant-lamp.jpg',
-  'led-profile-pendant': '/hero-pendant.jpg',
-  pendant: '/hero-pendant.jpg',
-  'wall-lamp': '/hero-wall-lamp.jpg',
-  'led-wall-lamp': '/hero-wall-lamp.jpg',
-  'classic-wall-lamp': '/categories/wall-lamp.jpg',
-  wall: '/hero-wall-lamp.jpg',
-  'outdoor-light': '/hero-outdoor.jpg',
-  'gate-lamp': '/hero-outdoor.jpg',
-  'outdoor-wall-lamp': '/categories/outdoor-light.jpg',
-  'outdoor-hanging-lamp': '/categories/outdoor-light.jpg',
-  outdoor: '/hero-outdoor.jpg',
-  'table-lamp': '/banner-bedroom.jpg',
-  'dining-table-lamp': '/banner-amalfi.jpg',
-  'floor-lamp': '/banner-study.jpg',
-  'spare-part': '/craft-main.jpg',
-  'hanging-base': '/craft-main.jpg',
-  'spare-driver': '/craft-main.jpg',
-  'led-filament-bulb': '/craft-detail.jpg',
+  chandelier: '/hero-chandelier.webp',
+  'classic-chandelier': '/hero-chandelier.webp',
+  'led-chandelier': '/hero-chandelier.webp',
+  'e14-chandelier': '/categories/chandelier.webp',
+  'profile-chandelier': '/hero-chandelier.webp',
+  'glass-chandelier': '/hero-chandelier.webp',
+  'italian-chandelier': '/categories/chandelier.webp',
+  'modern-chandelier': '/hero-chandelier.webp',
+  'antique-chandelier': '/categories/chandelier.webp',
+  'fan-chandelier': '/hero-chandelier.webp',
+  'ceiling-chandelier': '/categories/chandelier.webp',
+  'double-height': '/hero-double-height.webp',
+  'crystal-chandelier': '/hero-double-height.webp',
+  'modern-double-height-chandelier': '/hero-double-height.webp',
+  'pendant-lamp': '/hero-pendant.webp',
+  'led-hanging-lamp': '/hero-pendant.webp',
+  'classic-hanging-lamp': '/categories/pendant-lamp.webp',
+  'led-profile-pendant': '/hero-pendant.webp',
+  pendant: '/hero-pendant.webp',
+  'wall-lamp': '/hero-wall-lamp.webp',
+  'led-wall-lamp': '/hero-wall-lamp.webp',
+  'classic-wall-lamp': '/categories/wall-lamp.webp',
+  wall: '/hero-wall-lamp.webp',
+  'outdoor-light': '/hero-outdoor.webp',
+  'gate-lamp': '/hero-outdoor.webp',
+  'outdoor-wall-lamp': '/categories/outdoor-light.webp',
+  'outdoor-hanging-lamp': '/categories/outdoor-light.webp',
+  outdoor: '/hero-outdoor.webp',
+  'table-lamp': '/banner-bedroom.webp',
+  'dining-table-lamp': '/banner-amalfi.webp',
+  'floor-lamp': '/banner-study.webp',
+  'spare-part': '/craft-main.webp',
+  'hanging-base': '/craft-main.webp',
+  'spare-driver': '/craft-main.webp',
+  'led-filament-bulb': '/craft-detail.webp',
 };
 
 // Real-World Architectural Project Installations Data (Curated for spatial context)
@@ -75,42 +75,42 @@ const ARCHITECTURAL_PROJECTS = [
     title: 'The Amanora Grand Residence',
     location: 'Lutyens Bungalow Zone, New Delhi',
     type: 'Luxury Villa',
-    image: '/categories/chandelier.jpg',
+    image: '/categories/chandelier.webp',
     tag: 'Living & Atrium',
   },
   {
     title: 'The St. Regis Duplex Penthouse',
     location: 'Worli Sea Face, Mumbai',
     type: 'Duplex Penthouse',
-    image: '/categories/double-height.jpg',
+    image: '/categories/double-height.webp',
     tag: 'Double-Height Void',
   },
   {
     title: 'Alila Heritage Estate',
     location: 'Jubilee Hills, Hyderabad',
     type: 'Private Estate',
-    image: '/categories/wall-lamp.jpg',
+    image: '/categories/wall-lamp.webp',
     tag: 'Corridor & Sconces',
   },
   {
     title: 'Verandah Dining Pavilion',
     location: 'Indiranagar, Bengaluru',
     type: 'Executive Banquet',
-    image: '/categories/pendant-lamp.jpg',
+    image: '/categories/pendant-lamp.webp',
     tag: 'Island Suspensions',
   },
   {
     title: 'Casa Sol Coastal Sanctuary',
     location: 'North Goa',
     type: 'Luxury Villa',
-    image: '/categories/outdoor-light.jpg',
+    image: '/categories/outdoor-light.webp',
     tag: 'Weatherproof Facade',
   },
   {
     title: 'Oberoi Suite Presidential Wing',
     location: 'Jaipur, Rajasthan',
     type: '5-Star Hospitality',
-    image: '/banner-empire.jpg',
+    image: '/banner-empire.webp',
     tag: 'Regal Crystal',
   },
 ];
@@ -614,11 +614,11 @@ export const ProductDetail = () => {
             src={
               CATEGORY_BANNER_MAP[catKey] ||
               currentImage?.url ||
-              '/hero-chandelier.jpg'
+              '/hero-chandelier.webp'
             }
             onError={(e) => {
               e.currentTarget.onerror = null;
-              e.currentTarget.src = '/hero-chandelier.jpg';
+              e.currentTarget.src = '/hero-chandelier.webp';
             }}
             alt={product.name}
             className="w-full h-full object-cover object-center filter brightness-105 contrast-105"

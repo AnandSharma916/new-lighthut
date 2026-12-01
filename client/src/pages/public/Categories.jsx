@@ -77,9 +77,9 @@ export const Categories = () => {
         {/* Background Architectural Collections Image */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/hero-chandelier.jpg"
+            src="/hero-chandelier.webp"
             onError={(e) => {
-              e.target.src = '/categories/pendant-lamp.jpg';
+              e.target.src = '/categories/pendant-lamp.webp';
             }}
             alt="Lighting Collections by Architectural Application"
             className="w-full h-full object-cover object-center filter brightness-105 contrast-105"
@@ -127,9 +127,9 @@ export const Categories = () => {
                 })) || [],
                 previewGallery: [
                   { url: `/categories/${category.slug}.jpg`, title: 'Primary Specimen' },
-                  { url: '/hero-chandelier.jpg', title: 'Architectural Centerpiece' },
-                  { url: '/craft-detail.jpg', title: 'Precision Craftsmanship' },
-                  { url: '/banner-amalfi.jpg', title: 'Warm Evening Illumination' },
+                  { url: '/hero-chandelier.webp', title: 'Architectural Centerpiece' },
+                  { url: '/craft-detail.webp', title: 'Precision Craftsmanship' },
+                  { url: '/banner-amalfi.webp', title: 'Warm Evening Illumination' },
                 ],
               };
 

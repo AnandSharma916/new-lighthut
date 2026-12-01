@@ -11,8 +11,8 @@ const FEATURED_BANNERS = [
     description: 'Warm bedside illumination & soothing ambient glow for restful living.',
     buttonText: 'SHOW MORE',
     link: '/catalog?category=table-lamp',
-    image: '/banner-bedroom-clean.jpg',
-    hoverImage: '/banner-bed.jpg',
+    image: '/banner-bedroom-clean.webp',
+    hoverImage: '/banner-bed.webp',
   },
   {
     id: 'banner-pendant-lamp',
@@ -21,8 +21,8 @@ const FEATURED_BANNERS = [
     description: 'Mouth-blown fluted glass & sleek modern silhouettes for statement spaces.',
     buttonText: 'SHOW MORE',
     link: '/catalog?category=pendant-lamp',
-    image: '/home/pendant-lh-2478.jpg',
-    hoverImage: '/home/pendant-lh-842.jpg',
+    image: '/home/pendant-lh-2478.webp',
+    hoverImage: '/home/pendant-lh-842.webp',
   },
   {
     id: 'banner-floor-lamp',
@@ -31,8 +31,8 @@ const FEATURED_BANNERS = [
     description: 'Statement arched floor lights & minimal vertical columns that define living spaces.',
     buttonText: 'SHOW MORE',
     link: '/catalog?category=floor-lamp',
-    image: '/categories/floor-lamp.jpg',
-    hoverImage: '/banner-empire.jpg',
+    image: '/categories/floor-lamp.webp',
+    hoverImage: '/banner-empire.webp',
   },
   {
     id: 'banner-chandelier',
@@ -41,8 +41,8 @@ const FEATURED_BANNERS = [
     description: 'Spectacular crystal cascades & luxury centerpiece designs for high ceilings.',
     buttonText: 'SHOW MORE',
     link: '/catalog?category=chandelier',
-    image: '/banner-chandelier-luxury.jpg',
-    hoverImage: '/categories/italian-chandelier.jpg',
+    image: '/banner-chandelier-luxury.webp',
+    hoverImage: '/categories/italian-chandelier.webp',
   },
   {
     id: 'banner-wall-lamp',
@@ -51,8 +51,8 @@ const FEATURED_BANNERS = [
     description: 'Refined wall illumination with direct and ambient wash for corridors & walls.',
     buttonText: 'SHOW MORE',
     link: '/catalog?category=wall-lamp',
-    image: '/home/wall-lh-141w.jpg',
-    hoverImage: '/home/wall-lh-7080w.jpg',
+    image: '/home/wall-lh-141w.webp',
+    hoverImage: '/home/wall-lh-7080w.webp',
   },
 ];
 
@@ -79,7 +79,7 @@ export const CategoryBannersGrid = () => {
                   loading="lazy"
                   decoding="async"
                   onError={(e) => {
-                    e.target.src = '/categories/pendant-lamp.jpg';
+                    e.target.src = '/categories/pendant-lamp.webp';
                   }}
                   alt={banner.title}
                   className="w-full h-full object-cover object-center transform scale-100 group-hover:scale-108 group-hover:opacity-0 transition-all duration-700 ease-out"

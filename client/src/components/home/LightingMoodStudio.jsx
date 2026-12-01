@@ -14,7 +14,7 @@ const ROOM_GUIDES = [
     recommendedCategory: 'Chandelier & Wall Lamps',
     categoryLink: '/catalog?category=chandelier',
     lightMood: 'Warm Golden Glow (Soft & Cozy)',
-    image: '/categories/chandelier.jpg',
+    image: '/categories/chandelier.webp',
   },
   {
     id: 'dining-room',
@@ -26,7 +26,7 @@ const ROOM_GUIDES = [
     recommendedCategory: 'Pendant Lamps',
     categoryLink: '/catalog?category=pendant-lamp',
     lightMood: 'Warm Ambient Light',
-    image: '/categories/pendant-lamp.jpg',
+    image: '/categories/pendant-lamp.webp',
   },
   {
     id: 'bedroom',
@@ -38,7 +38,7 @@ const ROOM_GUIDES = [
     recommendedCategory: 'Wall Lamps',
     categoryLink: '/catalog?category=wall-lamp',
     lightMood: 'Gentle Amber Glow (Flicker-Free)',
-    image: '/banner-bedroom.jpg',
+    image: '/banner-bedroom.webp',
   },
   {
     id: 'double-height',
@@ -50,7 +50,7 @@ const ROOM_GUIDES = [
     recommendedCategory: 'Double Height Chandeliers',
     categoryLink: '/catalog?category=double-height',
     lightMood: 'Sparkling Brilliant Warmth',
-    image: '/categories/double-height.jpg',
+    image: '/categories/double-height.webp',
   },
   {
     id: 'outdoor',
@@ -62,7 +62,7 @@ const ROOM_GUIDES = [
     recommendedCategory: 'Outdoor Lights',
     categoryLink: '/catalog?category=outdoor-light',
     lightMood: 'Clear Warm Illumination',
-    image: '/hero-outdoor.jpg',
+    image: '/hero-outdoor.webp',
   },
 ];
 

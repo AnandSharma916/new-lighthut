@@ -16,67 +16,67 @@ import { NEUTRAL_FALLBACK_IMAGE } from '../../utils/imageCompressor';
 
 // Curated high-resolution secondary hover images by category (ensures every product has an authentic HD alternate view)
 const CATEGORY_HOVER_MAP = {
-  'wall-lamp': '/categories/wall-lamp.jpg',
-  'led-wall-lamp': '/categories/led-wall-lamp.jpg',
-  'classic-wall-lamp': '/categories/classic-wall-lamp.jpg',
-  'pendant-lamp': '/categories/pendant-lamp.jpg',
-  'led-hanging-lamp': '/categories/led-hanging-lamp.jpg',
-  'classic-hanging-lamp': '/categories/classic-hanging-lamp.jpg',
-  'led-profile-pendant': '/categories/profile-chandelier.jpg',
-  'chandelier': '/categories/chandelier.jpg',
-  'classic-chandelier': '/categories/chandelier.jpg',
-  'led-chandelier': '/categories/chandelier.jpg',
-  'e14-chandelier': '/categories/e14-chandelier.jpg',
-  'profile-chandelier': '/categories/profile-chandelier.jpg',
-  'glass-chandelier': '/categories/glass-chandelier.jpg',
-  'italian-chandelier': '/categories/italian-chandelier.jpg',
-  'modern-chandelier': '/categories/modern-chandelier.jpg',
-  'antic-chandelier': '/categories/antic-chandelier.jpg',
-  'antique-chandelier': '/categories/antic-chandelier.jpg',
-  'fan-chandelier': '/categories/fan-chandelier.jpg',
-  'ceiling-chandelier': '/categories/ceiling-chandelier.jpg',
-  'double-height': '/categories/double-height.jpg',
-  'crystal-chandelier': '/categories/double-height.jpg',
-  'modern-chandelier-dh': '/categories/modern-chandelier-dh.jpg',
-  'dining-table-lamp': '/categories/dining-table-lamp.jpg',
-  'outdoor-light': '/categories/outdoor-light.jpg',
-  'gate-lamp': '/categories/outdoor-light.jpg',
-  'outdoor-wall-lamp': '/hero-outdoor.jpg',
-  'outdoor-hanging-lamp': '/categories/outdoor-light.jpg',
-  'table-lamp': '/categories/table-lamp.jpg',
-  'floor-lamp': '/categories/floor-lamp.jpg',
-  'led-filament-bulb': '/categories/led-filament-bulb.jpg',
-  'spare-part': '/categories/spare-part.jpg',
-  'hanging-base': '/categories/hanging-base.jpg',
-  'spare-driver': '/categories/spare-driver.jpg',
+  'wall-lamp': '/categories/wall-lamp.webp',
+  'led-wall-lamp': '/categories/led-wall-lamp.webp',
+  'classic-wall-lamp': '/categories/classic-wall-lamp.webp',
+  'pendant-lamp': '/categories/pendant-lamp.webp',
+  'led-hanging-lamp': '/categories/led-hanging-lamp.webp',
+  'classic-hanging-lamp': '/categories/classic-hanging-lamp.webp',
+  'led-profile-pendant': '/categories/profile-chandelier.webp',
+  'chandelier': '/categories/chandelier.webp',
+  'classic-chandelier': '/categories/chandelier.webp',
+  'led-chandelier': '/categories/chandelier.webp',
+  'e14-chandelier': '/categories/e14-chandelier.webp',
+  'profile-chandelier': '/categories/profile-chandelier.webp',
+  'glass-chandelier': '/categories/glass-chandelier.webp',
+  'italian-chandelier': '/categories/italian-chandelier.webp',
+  'modern-chandelier': '/categories/modern-chandelier.webp',
+  'antic-chandelier': '/categories/antic-chandelier.webp',
+  'antique-chandelier': '/categories/antic-chandelier.webp',
+  'fan-chandelier': '/categories/fan-chandelier.webp',
+  'ceiling-chandelier': '/categories/ceiling-chandelier.webp',
+  'double-height': '/categories/double-height.webp',
+  'crystal-chandelier': '/categories/double-height.webp',
+  'modern-chandelier-dh': '/categories/modern-chandelier-dh.webp',
+  'dining-table-lamp': '/categories/dining-table-lamp.webp',
+  'outdoor-light': '/categories/outdoor-light.webp',
+  'gate-lamp': '/categories/outdoor-light.webp',
+  'outdoor-wall-lamp': '/hero-outdoor.webp',
+  'outdoor-hanging-lamp': '/categories/outdoor-light.webp',
+  'table-lamp': '/categories/table-lamp.webp',
+  'floor-lamp': '/categories/floor-lamp.webp',
+  'led-filament-bulb': '/categories/led-filament-bulb.webp',
+  'spare-part': '/categories/spare-part.webp',
+  'hanging-base': '/categories/hanging-base.webp',
+  'spare-driver': '/categories/spare-driver.webp',
 };
 
 // Fallback cover image by category / subcategory
 export const getCategoryDefaultCover = (cat) => {
   const c = String(cat || '').toLowerCase();
-  if (c.includes('e14')) return '/categories/e14-chandelier.jpg';
-  if (c.includes('profile')) return '/categories/profile-chandelier.jpg';
-  if (c.includes('glass')) return '/categories/glass-chandelier.jpg';
-  if (c.includes('italian')) return '/categories/italian-chandelier.jpg';
-  if (c.includes('sputnik') || (c.includes('modern') && c.includes('chandelier') && !c.includes('double'))) return '/categories/modern-chandelier.jpg';
-  if (c.includes('antic') || c.includes('antique')) return '/categories/antic-chandelier.jpg';
-  if (c.includes('ceiling') && c.includes('chandelier')) return '/categories/ceiling-chandelier.jpg';
-  if (c.includes('led') && c.includes('wall')) return '/categories/led-wall-lamp.jpg';
-  if (c.includes('classic') && c.includes('wall')) return '/categories/classic-wall-lamp.jpg';
-  if (c.includes('led') && (c.includes('pendant') || c.includes('hanging'))) return '/categories/led-hanging-lamp.jpg';
-  if (c.includes('classic') && (c.includes('pendant') || c.includes('hanging'))) return '/categories/classic-hanging-lamp.jpg';
-  if (c.includes('wall')) return '/categories/wall-lamp.jpg';
-  if (c.includes('pendant') || c.includes('hanging')) return '/categories/pendant-lamp.jpg';
-  if (c.includes('fan')) return '/categories/fan-chandelier.jpg';
-  if (c.includes('double')) return '/categories/double-height.jpg';
-  if (c.includes('dining')) return '/categories/dining-table-lamp.jpg';
-  if (c.includes('outdoor') || c.includes('gate')) return '/categories/outdoor-light.jpg';
-  if (c.includes('table')) return '/categories/table-lamp.jpg';
-  if (c.includes('floor')) return '/categories/floor-lamp.jpg';
-  if (c.includes('bulb') || c.includes('filament')) return '/categories/led-filament-bulb.jpg';
-  if (c.includes('driver')) return '/categories/spare-driver.jpg';
-  if (c.includes('base') || c.includes('spare')) return '/categories/hanging-base.jpg';
-  if (c.includes('chandelier')) return '/categories/chandelier.jpg';
+  if (c.includes('e14')) return '/categories/e14-chandelier.webp';
+  if (c.includes('profile')) return '/categories/profile-chandelier.webp';
+  if (c.includes('glass')) return '/categories/glass-chandelier.webp';
+  if (c.includes('italian')) return '/categories/italian-chandelier.webp';
+  if (c.includes('sputnik') || (c.includes('modern') && c.includes('chandelier') && !c.includes('double'))) return '/categories/modern-chandelier.webp';
+  if (c.includes('antic') || c.includes('antique')) return '/categories/antic-chandelier.webp';
+  if (c.includes('ceiling') && c.includes('chandelier')) return '/categories/ceiling-chandelier.webp';
+  if (c.includes('led') && c.includes('wall')) return '/categories/led-wall-lamp.webp';
+  if (c.includes('classic') && c.includes('wall')) return '/categories/classic-wall-lamp.webp';
+  if (c.includes('led') && (c.includes('pendant') || c.includes('hanging'))) return '/categories/led-hanging-lamp.webp';
+  if (c.includes('classic') && (c.includes('pendant') || c.includes('hanging'))) return '/categories/classic-hanging-lamp.webp';
+  if (c.includes('wall')) return '/categories/wall-lamp.webp';
+  if (c.includes('pendant') || c.includes('hanging')) return '/categories/pendant-lamp.webp';
+  if (c.includes('fan')) return '/categories/fan-chandelier.webp';
+  if (c.includes('double')) return '/categories/double-height.webp';
+  if (c.includes('dining')) return '/categories/dining-table-lamp.webp';
+  if (c.includes('outdoor') || c.includes('gate')) return '/categories/outdoor-light.webp';
+  if (c.includes('table')) return '/categories/table-lamp.webp';
+  if (c.includes('floor')) return '/categories/floor-lamp.webp';
+  if (c.includes('bulb') || c.includes('filament')) return '/categories/led-filament-bulb.webp';
+  if (c.includes('driver')) return '/categories/spare-driver.webp';
+  if (c.includes('base') || c.includes('spare')) return '/categories/hanging-base.webp';
+  if (c.includes('chandelier')) return '/categories/chandelier.webp';
   return NEUTRAL_FALLBACK_IMAGE;
 };
 

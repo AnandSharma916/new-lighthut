@@ -74,10 +74,10 @@ export const Contact = () => {
         {/* Architectural Background Photography */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/contact-banner-lighthut.jpg"
+            src="/contact-banner-lighthut.webp"
             onError={(e) => {
               e.currentTarget.onerror = null;
-              e.currentTarget.src = '/showroom-hero-hd.jpg';
+              e.currentTarget.src = '/showroom-hero-hd.webp';
             }}
             alt="LightHut Decorative Solutions Showroom"
             className="w-full h-full object-cover object-center filter brightness-[0.82] contrast-[1.05]"

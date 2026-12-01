@@ -22,7 +22,7 @@ export const Projects = () => {
       lampType: 'Chandelier',
       lampIcon: '✨',
       year: '2025',
-      image: '/categories/chandelier.jpg',
+      image: '/categories/chandelier.webp',
       description: 'Cascading Murano-inspired crystal prisms commanding a 28ft double-height central atrium, engineered with motorized winch suspension and circadian 3000K warm illumination.',
       specs: '28ft Ceiling Drop • Up to 6m Suspension • K9 Murano Prisms',
       fixtures: ['LH-CH880 Royal Waterfall', 'LH-2036 Ring Pendant', 'LH-6036 Slim Sconce'],
@@ -36,7 +36,7 @@ export const Projects = () => {
       lampType: 'Wall Lamp',
       lampIcon: '💡',
       year: '2025',
-      image: '/categories/wall-lamp.jpg',
+      image: '/categories/wall-lamp.webp',
       description: 'Bi-directional wall grazers & fluted opal glass sconces delivering soft, anti-glare ambient warmth along master bedroom alcoves and private corridors.',
       specs: 'Ra > 95 CRI • 2700K Warm Twilight • Dual-Emission Beam',
       fixtures: ['LH-6031W Brushed Gold', 'LH-3303 Fluted Opal Sconce'],
@@ -50,7 +50,7 @@ export const Projects = () => {
       lampType: 'Pendant Lamp',
       lampIcon: '🔆',
       year: '2024',
-      image: '/categories/pendant-lamp.jpg',
+      image: '/categories/pendant-lamp.webp',
       description: 'Mouth-blown fluted glass cluster pendants providing warm, intimate focal pools of light over solid walnut dining tables with anti-flicker dimming.',
       specs: 'Dim-to-Warm 2200K-3000K • Mouth-Blown Borosilicate',
       fixtures: ['LH-P124 Smoked Fluted Glass', 'LH-G074A Champagne Drop', 'LH-SD102W Wall Light'],
@@ -64,7 +64,7 @@ export const Projects = () => {
       lampType: 'Outdoor & Facade',
       lampIcon: '🌿',
       year: '2025',
-      image: '/categories/outdoor-light.jpg',
+      image: '/categories/outdoor-light.webp',
       description: 'IP65 marine-grade architectural facade grazers highlighting textured fluted stone panels without upward light pollution, tested against severe monsoon downpours.',
       specs: 'IP65 / IK08 • Marine Aluminum • Dark-Sky Compliant Optics',
       fixtures: ['LH-OD501 Dark-Sky Grazer', 'LH-TR48 Recessed Track'],
@@ -78,7 +78,7 @@ export const Projects = () => {
       lampType: 'Double Height',
       lampIcon: '🏛️',
       year: '2025',
-      image: '/categories/double-height.jpg',
+      image: '/categories/double-height.webp',
       description: 'Monumental cascading spiral drop installation engineered with reinforced aircraft-grade steel cables for a 24ft double-height living foyer and floating staircase.',
       specs: '24ft Duplex Volume • Multi-Zone DALI-2 • 12,000 lm',
       fixtures: ['LH-DH901 Grand Helical Cascade', 'LH-2036 Modern Ring Chandelier'],
@@ -92,7 +92,7 @@ export const Projects = () => {
       lampType: 'Magnetic Track',
       lampIcon: '⚡',
       year: '2025',
-      image: '/hero-chandelier.jpg',
+      image: '/hero-chandelier.webp',
       description: 'Recessed low-voltage magnetic rails with tool-free modular spotlights and wall wash optics casting clean accent lighting across contemporary art galleries.',
       specs: 'Ultra Low Glare UGR < 13 • 48V Safe • Modular Snap-in',
       fixtures: ['LH-TR48 48V System', 'LH-6031W Brushed Gold Sconce'],
@@ -106,7 +106,7 @@ export const Projects = () => {
       lampType: 'Table & Floor',
       lampIcon: '🪔',
       year: '2024',
-      image: '/categories/table-lamp.jpg',
+      image: '/categories/table-lamp.webp',
       description: 'Sculptural solid Italian Carrara marble base task lamps and arched brushed brass floor luminaires delivering gentle reading light for executive study suites.',
       specs: 'Carrara Marble Base • 3-Stage Touch Dimming • High CRI',
       fixtures: ['LH-T2309 Marble Arc', 'LH-B6002W Reading Light'],
@@ -120,7 +120,7 @@ export const Projects = () => {
       lampType: 'Dining Lamp',
       lampIcon: '🍽️',
       year: '2025',
-      image: '/categories/dining-table-lamp.jpg',
+      image: '/categories/dining-table-lamp.webp',
       description: 'Minimalist brushed bronze linear suspension fixture with precision honeycomb anti-glare louvers illuminating waterfront executive dining tables.',
       specs: 'Honeycomb Anti-Glare • Dim-to-Warm • Brushed Bronze',
       fixtures: ['LH-DL204 Linear Bar', 'LH-6031W Gold Sconce'],
@@ -139,9 +139,9 @@ export const Projects = () => {
         {/* Background Architectural Showcase Image */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/showroom-hero-hd.jpg"
+            src="/showroom-hero-hd.webp"
             onError={(e) => {
-              e.target.src = '/craft-main.jpg';
+              e.target.src = '/craft-main.webp';
             }}
             alt="Architectural Lighting Projects & Masterpiece Installations"
             className="w-full h-full object-cover object-center filter brightness-[0.85] contrast-[1.05]"
@@ -212,7 +212,7 @@ export const Projects = () => {
                       src={project.image}
                       onError={(e) => {
                         e.currentTarget.onerror = null;
-                        e.currentTarget.src = '/categories/double-height.jpg';
+                        e.currentTarget.src = '/categories/double-height.webp';
                       }}
                       alt={project.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

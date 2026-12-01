@@ -10,70 +10,70 @@ const WORK_ITEMS_ROW1 = [
     title: 'Skyline Multi-Storey Villa',
     category: 'Architectural Elevation',
     location: 'Palm Jumeirah',
-    image: '/hero-double-height.jpg',
+    image: '/hero-double-height.webp',
   },
   {
     id: 'work-2',
     title: 'Velvet Master Suite',
     category: 'Circadian Bedside Glow',
     location: 'Mayfair, London',
-    image: '/banner-bedroom.jpg',
+    image: '/banner-bedroom.webp',
   },
   {
     id: 'work-3',
     title: 'Double-Height Grand Salon',
     category: 'Chandelier Statement',
     location: 'Beverly Hills',
-    image: '/categories/double-height.jpg',
+    image: '/categories/double-height.webp',
   },
   {
     id: 'work-4',
     title: 'Minimalist Architectural Lounge',
     category: 'Linear Cove Illumination',
     location: 'TriBeCa Loft',
-    image: '/categories/profile-chandelier.jpg',
+    image: '/categories/profile-chandelier.webp',
   },
   {
     id: 'work-5',
     title: 'Contemporary Luxury Suite',
     category: 'Indirect Ceiling Graze',
     location: 'South Kensington',
-    image: '/categories/led-wall-lamp.jpg',
+    image: '/categories/led-wall-lamp.webp',
   },
   {
     id: 'work-6',
     title: 'Scandi Living & Dome Luminaire',
     category: 'Warm Ambient Task',
     location: 'Copenhagen',
-    image: '/categories/floor-lamp.jpg',
+    image: '/categories/floor-lamp.webp',
   },
   {
     id: 'work-7',
     title: 'Geometric Facade & Balcony Wash',
     category: 'Exterior Grazing',
     location: 'Bel Air Estate',
-    image: '/hero-outdoor.jpg',
+    image: '/hero-outdoor.webp',
   },
   {
     id: 'work-8',
     title: 'Dining Alcove & Glass Drops',
     category: 'Suspended Pendants',
     location: 'Zurich Penthouse',
-    image: '/categories/pendant-lamp.jpg',
+    image: '/categories/pendant-lamp.webp',
   },
   {
     id: 'work-9',
     title: 'Backlit Stone Dressing Suite',
     category: 'Vanity Accent',
     location: 'Milanese Residence',
-    image: '/banner-study.jpg',
+    image: '/banner-study.webp',
   },
   {
     id: 'work-10',
     title: 'Sunlit Coastal Terrace',
     category: 'Outdoor Architectural',
     location: 'Malibu Coast',
-    image: '/categories/outdoor-light.jpg',
+    image: '/categories/outdoor-light.webp',
   },
 ];
 
@@ -83,70 +83,70 @@ const WORK_ITEMS_ROW2 = [
     title: 'Art Deco Ballroom Centerpiece',
     category: 'Multi-Tier Brass Chandelier',
     location: 'Parisian Salon',
-    image: '/categories/italian-chandelier.jpg',
+    image: '/categories/italian-chandelier.webp',
   },
   {
     id: 'work-12',
     title: 'Japandi Bedside Zen Alcove',
     category: 'Halo Sconce & Drops',
     location: 'Kyoto Sanctuary',
-    image: '/categories/classic-hanging-lamp.jpg',
+    image: '/categories/classic-hanging-lamp.webp',
   },
   {
     id: 'work-13',
     title: 'Boutique Residence Glass Elevation',
     category: 'Vertical Facade Wash',
     location: 'Sydney Harbour',
-    image: '/categories/modern-chandelier-dh.jpg',
+    image: '/categories/modern-chandelier-dh.webp',
   },
   {
     id: 'work-14',
     title: 'Private Art Collector Gallery',
     category: 'Museum Track Grazing',
     location: 'Chelsea, NYC',
-    image: '/categories/e14-chandelier.jpg',
+    image: '/categories/e14-chandelier.webp',
   },
   {
     id: 'work-15',
     title: 'Monolithic Kitchen Island',
     category: 'Linear Brass Drops',
     location: 'Melbourne Residence',
-    image: '/categories/dining-table-lamp.jpg',
+    image: '/categories/dining-table-lamp.webp',
   },
   {
     id: 'work-16',
     title: 'Onyx Spa Sanctuary',
     category: 'Concealed LED Backlight',
     location: 'Monaco Penthouse',
-    image: '/categories/glass-chandelier.jpg',
+    image: '/categories/glass-chandelier.webp',
   },
   {
     id: 'work-17',
     title: 'Sculptural Halo Suspension',
     category: 'Ring Chandelier',
     location: 'Belgravia, London',
-    image: '/categories/modern-chandelier.jpg',
+    image: '/categories/modern-chandelier.webp',
   },
   {
     id: 'work-18',
     title: 'Infinity Pool Terrace Lighting',
     category: 'Low-Glare In-Ground Grazers',
     location: 'Santorini Cliffside',
-    image: '/categories/antic-chandelier.jpg',
+    image: '/categories/antic-chandelier.webp',
   },
   {
     id: 'work-19',
     title: 'Heritage Library Reading Nook',
     category: 'Millwork Concealed Wash',
     location: 'Edinburgh',
-    image: '/categories/fan-chandelier.jpg',
+    image: '/categories/fan-chandelier.webp',
   },
   {
     id: 'work-20',
     title: 'Cantilevered Staircase & Cascades',
     category: 'Floating Tread Sconces',
     location: 'Vancouver Estate',
-    image: '/categories/ceiling-chandelier.jpg',
+    image: '/categories/ceiling-chandelier.webp',
   },
 ];
 
@@ -201,7 +201,7 @@ export const OurWorkShowcaseSection = () => {
                 <img loading="lazy" decoding="async"
                   src={item.image}
                   onError={(e) => {
-                    e.target.src = '/categories/double-height.jpg';
+                    e.target.src = '/categories/double-height.webp';
                   }}
                   alt={item.title}
                   className="w-full h-full object-cover object-center transform group-hover:scale-108 transition-transform duration-700 ease-out"
@@ -245,7 +245,7 @@ export const OurWorkShowcaseSection = () => {
                 <img loading="lazy" decoding="async"
                   src={item.image}
                   onError={(e) => {
-                    e.target.src = '/craft-main.jpg';
+                    e.target.src = '/craft-main.webp';
                   }}
                   alt={item.title}
                   className="w-full h-full object-cover object-center transform group-hover:scale-108 transition-transform duration-700 ease-out"

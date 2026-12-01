@@ -14,21 +14,21 @@ export const MASTER_CATEGORIES = [
     tag: 'Grand Statements',
     description: 'Magnificent multi-tier chandeliers spanning LED, Italian Murano glass, architectural profiles, classic antique, and ceiling fan hybrids.',
     specs: 'K9 Crystal • Precision Metal • Up to 5m Drops',
-    image: '/categories/chandelier.jpg',
+    image: '/categories/chandelier.webp',
     featuredFixture: 'LH-CH101 Multi-Tier Ring Chandelier',
     productsCount: 9,
     total: 9,
     subcategories: [
-      { name: 'LED Chandelier', slug: 'led-chandelier', count: 6, image: '/categories/chandelier.jpg' },
-      { name: 'Classic Chandelier', slug: 'classic-chandelier', count: 5, image: '/categories/chandelier.jpg' },
-      { name: 'E14 Chandelier', slug: 'e14-chandelier', count: 2, image: '/categories/e14-chandelier.jpg' },
-      { name: 'Profile Chandelier', slug: 'profile-chandelier', count: 2, image: '/categories/profile-chandelier.jpg' },
-      { name: 'Glass Chandelier', slug: 'glass-chandelier', count: 2, image: '/categories/glass-chandelier.jpg' },
-      { name: 'Italian Chandelier', slug: 'italian-chandelier', count: 2, image: '/categories/italian-chandelier.jpg' },
-      { name: 'Modern Chandelier', slug: 'modern-chandelier', count: 2, image: '/categories/modern-chandelier.jpg' },
-      { name: 'Antique Chandelier', slug: 'antique-chandelier', count: 2, image: '/categories/antic-chandelier.jpg' },
-      { name: 'Fan Chandelier', slug: 'fan-chandelier', count: 2, image: '/categories/fan-chandelier.jpg' },
-      { name: 'Celling Chandelier', slug: 'ceiling-chandelier', count: 2, image: '/categories/ceiling-chandelier.jpg' },
+      { name: 'LED Chandelier', slug: 'led-chandelier', count: 6, image: '/categories/chandelier.webp' },
+      { name: 'Classic Chandelier', slug: 'classic-chandelier', count: 5, image: '/categories/chandelier.webp' },
+      { name: 'E14 Chandelier', slug: 'e14-chandelier', count: 2, image: '/categories/e14-chandelier.webp' },
+      { name: 'Profile Chandelier', slug: 'profile-chandelier', count: 2, image: '/categories/profile-chandelier.webp' },
+      { name: 'Glass Chandelier', slug: 'glass-chandelier', count: 2, image: '/categories/glass-chandelier.webp' },
+      { name: 'Italian Chandelier', slug: 'italian-chandelier', count: 2, image: '/categories/italian-chandelier.webp' },
+      { name: 'Modern Chandelier', slug: 'modern-chandelier', count: 2, image: '/categories/modern-chandelier.webp' },
+      { name: 'Antique Chandelier', slug: 'antique-chandelier', count: 2, image: '/categories/antic-chandelier.webp' },
+      { name: 'Fan Chandelier', slug: 'fan-chandelier', count: 2, image: '/categories/fan-chandelier.webp' },
+      { name: 'Celling Chandelier', slug: 'ceiling-chandelier', count: 2, image: '/categories/ceiling-chandelier.webp' },
     ],
   },
 
@@ -42,14 +42,14 @@ export const MASTER_CATEGORIES = [
     tag: 'Sculptural Suspensions',
     description: 'Suspended architectural lighting fixtures, mouth-blown fluted glass, and spun brass pendants for dining islands and reception spaces.',
     specs: 'LED & Classic • Dim-to-Warm • 1,200 - 3,400 lm',
-    image: '/categories/pendant-lamp.jpg',
+    image: '/categories/pendant-lamp.webp',
     featuredFixture: 'LH-842/1L-3L Led Hanging Lamp',
     productsCount: 87,
     total: 87,
     subcategories: [
-      { name: 'LED Hanging Lamp', slug: 'led-hanging-lamp', count: 35, image: '/categories/led-hanging-lamp.jpg' },
-      { name: 'Hanging Lamp', slug: 'classic-hanging-lamp', count: 52, image: '/categories/classic-hanging-lamp.jpg' },
-      { name: 'LED Profile Pendant', slug: 'led-profile-pendant', count: 0, image: '/categories/profile-chandelier.jpg' },
+      { name: 'LED Hanging Lamp', slug: 'led-hanging-lamp', count: 35, image: '/categories/led-hanging-lamp.webp' },
+      { name: 'Hanging Lamp', slug: 'classic-hanging-lamp', count: 52, image: '/categories/classic-hanging-lamp.webp' },
+      { name: 'LED Profile Pendant', slug: 'led-profile-pendant', count: 0, image: '/categories/profile-chandelier.webp' },
     ],
   },
 
@@ -63,13 +63,13 @@ export const MASTER_CATEGORIES = [
     tag: 'Architectural Sconces',
     description: 'Bi-directional wall grazers, fluted glass sconces, and indirect perimeter illumination for corridors, foyers, and bedside alcoves.',
     specs: 'LED & Classic • Ra > 95 • 3000K Warm • IP44 Rated',
-    image: '/categories/wall-lamp.jpg',
+    image: '/categories/wall-lamp.webp',
     featuredFixture: 'LH-172W Led Wall Lamp',
     productsCount: 36,
     total: 36,
     subcategories: [
-      { name: 'LED Wall Lamp', slug: 'led-wall-lamp', count: 25, image: '/categories/led-wall-lamp.jpg' },
-      { name: 'Wall Lamp', slug: 'classic-wall-lamp', count: 11, image: '/categories/classic-wall-lamp.jpg' },
+      { name: 'LED Wall Lamp', slug: 'led-wall-lamp', count: 25, image: '/categories/led-wall-lamp.webp' },
+      { name: 'Wall Lamp', slug: 'classic-wall-lamp', count: 11, image: '/categories/classic-wall-lamp.webp' },
     ],
   },
 
@@ -83,13 +83,13 @@ export const MASTER_CATEGORIES = [
     tag: 'High-Ceiling Scale',
     description: 'Bespoke monumental cascade chandeliers and modern sculptural fixtures designed for 18ft+ double-height living rooms, stairwells, and grand foyers.',
     specs: 'Multi-Zone DALI Control • High Lumen • Heavy-Duty Suspension',
-    image: '/categories/double-height.jpg',
+    image: '/categories/double-height.webp',
     featuredFixture: 'LH-DH101 Grand Crystal Cascade',
     productsCount: 2,
     total: 2,
     subcategories: [
-      { name: 'Crystal Chandelier', slug: 'crystal-chandelier', count: 1, image: '/categories/double-height.jpg' },
-      { name: 'Modern Chandelier', slug: 'modern-chandelier-dh', count: 1, image: '/categories/modern-chandelier-dh.jpg' },
+      { name: 'Crystal Chandelier', slug: 'crystal-chandelier', count: 1, image: '/categories/double-height.webp' },
+      { name: 'Modern Chandelier', slug: 'modern-chandelier-dh', count: 1, image: '/categories/modern-chandelier-dh.webp' },
     ],
   },
 
@@ -103,7 +103,7 @@ export const MASTER_CATEGORIES = [
     tag: 'Epicurean Warmth',
     description: 'Curated intimate dining luminaires, cordless rechargeable accent lamps, and low-profile warm illumination tailored for executive dining spaces.',
     specs: '2700K Warm Glow • Cordless Touch Dimming • High CRI > 95',
-    image: '/categories/dining-table-lamp.jpg',
+    image: '/categories/dining-table-lamp.webp',
     featuredFixture: 'LH-DT101 Brushed Gold Dining Lamp',
     productsCount: 1,
     total: 1,
@@ -120,14 +120,14 @@ export const MASTER_CATEGORIES = [
     tag: 'Weatherproof IP65',
     description: 'IP65-rated gate pillar lanterns and exterior wall grazers engineered with marine-grade aluminum to resist moisture, UV rays, and extreme weather.',
     specs: 'IP65 Rated • Die-Cast Aluminum • Weatherproof Glass',
-    image: '/categories/outdoor-light.jpg',
+    image: '/categories/outdoor-light.webp',
     featuredFixture: 'LH-920 (Gate) Outdoor Gate Lamp',
     productsCount: 47,
     total: 47,
     subcategories: [
-      { name: 'Gate Lamp', slug: 'gate-lamp', count: 25, image: '/categories/outdoor-light.jpg' },
-      { name: 'Wall Lamp', slug: 'outdoor-wall-lamp', count: 22, image: '/hero-outdoor.jpg' },
-      { name: 'Hanging Lamp', slug: 'outdoor-hanging-lamp', count: 0, image: '/categories/outdoor-light.jpg' },
+      { name: 'Gate Lamp', slug: 'gate-lamp', count: 25, image: '/categories/outdoor-light.webp' },
+      { name: 'Wall Lamp', slug: 'outdoor-wall-lamp', count: 22, image: '/hero-outdoor.webp' },
+      { name: 'Hanging Lamp', slug: 'outdoor-hanging-lamp', count: 0, image: '/categories/outdoor-light.webp' },
     ],
   },
 
@@ -141,7 +141,7 @@ export const MASTER_CATEGORIES = [
     tag: 'Sculptural Desks & Bedside',
     description: 'Designer bedside sconces, ceramic studio lamps, and solid brass task lights bringing focused reading light and atmospheric glow to bedside and console tables.',
     specs: 'Solid Brass & Ceramic • In-Line Dimmer • Fabric Cord',
-    image: '/categories/table-lamp.jpg',
+    image: '/categories/table-lamp.webp',
     featuredFixture: 'LH-TL101 Marble Base Mushroom Lamp',
     productsCount: 2,
     total: 2,
@@ -158,7 +158,7 @@ export const MASTER_CATEGORIES = [
     tag: 'Freestanding Columns & Arcs',
     description: 'Statement arched floor lights, minimal vertical light bars, and mid-century tripod fixtures that define living room seating arrangements.',
     specs: 'Weighted Base • Foot Switch • Telescopic Height',
-    image: '/categories/floor-lamp.jpg',
+    image: '/categories/floor-lamp.webp',
     featuredFixture: 'LH-FL101 Arched Brass Arc Floor Lamp',
     productsCount: 2,
     total: 2,
@@ -175,7 +175,7 @@ export const MASTER_CATEGORIES = [
     tag: 'Edison Heritage Glow',
     description: 'Vintage-style Amber and Golden tinted Edison LED filament bulbs with spiral and cross-pattern elements, offering antique warmth with 90% energy savings.',
     specs: 'Standard Screw Base • 2200K Amber Glow • 15,000h Lifespan',
-    image: '/categories/led-filament-bulb.jpg',
+    image: '/categories/led-filament-bulb.webp',
     featuredFixture: 'LH-FB101 ST64 Amber Spiral Filament',
     productsCount: 3,
     total: 3,
@@ -192,13 +192,13 @@ export const MASTER_CATEGORIES = [
     tag: 'Hardware & Power Drivers',
     description: 'Heavy-duty multi-port hanging ceiling canopies, suspension wire kits, and precision constant-current LED replacement drivers for ongoing fixture maintenance.',
     specs: 'Universal Fit • 12V/24V/Constant Current • CE Certified',
-    image: '/categories/spare-part.jpg',
+    image: '/categories/spare-part.webp',
     featuredFixture: 'LH-SP101 Multi-Port Ceiling Canopy Base',
     productsCount: 4,
     total: 4,
     subcategories: [
-      { name: 'Hanging Base', slug: 'hanging-base', count: 2, image: '/categories/hanging-base.jpg' },
-      { name: 'Spare Driver', slug: 'spare-driver', count: 2, image: '/categories/spare-driver.jpg' },
+      { name: 'Hanging Base', slug: 'hanging-base', count: 2, image: '/categories/hanging-base.webp' },
+      { name: 'Spare Driver', slug: 'spare-driver', count: 2, image: '/categories/spare-driver.webp' },
     ],
   },
 ];
@@ -222,8 +222,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/products/led-wall-lamp/lh-172w-led-wall-lamp.jpg', alt: 'LH-172W Led Wall Lamp', isCover: true },
-      { url: '/products/led-wall-lamp/lh-172w-led-wall-lamp-full.jpg', alt: 'LH-172W Led Wall Lamp installed view', isCover: false },
+      { url: '/products/led-wall-lamp/lh-172w-led-wall-lamp.webp', alt: 'LH-172W Led Wall Lamp', isCover: true },
+      { url: '/products/led-wall-lamp/lh-172w-led-wall-lamp-full.webp', alt: 'LH-172W Led Wall Lamp installed view', isCover: false },
     ],
     specifications: {
       material: 'Iron / Crystal',
@@ -247,8 +247,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/products/led-wall-lamp/lh-169w-led-wall-lamp.jpg', alt: 'LH-169W Led Wall Lamp', isCover: true },
-      { url: '/products/led-wall-lamp/lh-169w-led-wall-lamp-full.jpg', alt: 'LH-169W Led Wall Lamp installed view', isCover: false },
+      { url: '/products/led-wall-lamp/lh-169w-led-wall-lamp.webp', alt: 'LH-169W Led Wall Lamp', isCover: true },
+      { url: '/products/led-wall-lamp/lh-169w-led-wall-lamp-full.webp', alt: 'LH-169W Led Wall Lamp installed view', isCover: false },
     ],
     specifications: {
       material: 'Iron / Crystal',
@@ -274,8 +274,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/products/classic-wall-lamp/lh-050w-modern-wall-lamp.jpg', alt: 'LH-050W Modern Wall Lamp', isCover: true },
-      { url: '/products/classic-wall-lamp/lh-050w-modern-wall-lamp-full.jpg', alt: 'LH-050W Modern Wall Lamp installed view', isCover: false },
+      { url: '/products/classic-wall-lamp/lh-050w-modern-wall-lamp.webp', alt: 'LH-050W Modern Wall Lamp', isCover: true },
+      { url: '/products/classic-wall-lamp/lh-050w-modern-wall-lamp-full.webp', alt: 'LH-050W Modern Wall Lamp installed view', isCover: false },
     ],
     specifications: {
       dimensions: 'H440*W80mm',
@@ -301,8 +301,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/products/led-hanging-lamp/lh-8892-1l-led-crystal-hanging-lamp.jpg', alt: 'LH-8892-1L Led Crystal Hanging Lamp', isCover: true },
-      { url: '/products/led-hanging-lamp/lh-8892-1l-led-crystal-hanging-lamp-full.jpg', alt: 'LH-8892-1L Led Crystal Hanging Lamp installed view', isCover: false },
+      { url: '/products/led-hanging-lamp/lh-8892-1l-led-crystal-hanging-lamp.webp', alt: 'LH-8892-1L Led Crystal Hanging Lamp', isCover: true },
+      { url: '/products/led-hanging-lamp/lh-8892-1l-led-crystal-hanging-lamp-full.webp', alt: 'LH-8892-1L Led Crystal Hanging Lamp installed view', isCover: false },
     ],
     specifications: {
       dimensions: '225mm',
@@ -328,8 +328,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/products/classic-hanging-lamp/lh-26-1l-3l-metal-hanging-lamp.jpg', alt: 'LH-26/1L-3L Metal Hanging Lamp', isCover: true },
-      { url: '/products/classic-hanging-lamp/lh-26-1l-3l-metal-hanging-lamp-full.jpg', alt: 'LH-26/1L-3L Metal Hanging Lamp installed view', isCover: false },
+      { url: '/products/classic-hanging-lamp/lh-26-1l-3l-metal-hanging-lamp.webp', alt: 'LH-26/1L-3L Metal Hanging Lamp', isCover: true },
+      { url: '/products/classic-hanging-lamp/lh-26-1l-3l-metal-hanging-lamp-full.webp', alt: 'LH-26/1L-3L Metal Hanging Lamp installed view', isCover: false },
     ],
     specifications: {
       dimensions: 'D200mm per lamp',
@@ -354,7 +354,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/chandelier.jpg', alt: 'LH-CH101 Orbital Chandelier', isCover: true },
+      { url: '/categories/chandelier.webp', alt: 'LH-CH101 Orbital Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Rings: 800mm + 600mm + 400mm Dia',
@@ -386,7 +386,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/e14-chandelier.jpg', alt: 'LH-CH201 8-Arm E14 French Candelabra Chandelier', isCover: true },
+      { url: '/categories/e14-chandelier.webp', alt: 'LH-CH201 8-Arm E14 French Candelabra Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 750mm, Body Height: 620mm',
@@ -418,7 +418,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/profile-chandelier.jpg', alt: 'LH-CH301 Linear Architectural Profile Chandelier', isCover: true },
+      { url: '/categories/profile-chandelier.webp', alt: 'LH-CH301 Linear Architectural Profile Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Length: 1500mm, Width: 45mm, Height: 75mm',
@@ -450,7 +450,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/glass-chandelier.jpg', alt: 'LH-CH401 Murano Cloud Glass Chandelier', isCover: true },
+      { url: '/categories/glass-chandelier.webp', alt: 'LH-CH401 Murano Cloud Glass Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Cluster Span: 900mm, Max Drop: 1800mm',
@@ -482,7 +482,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/italian-chandelier.jpg', alt: 'LH-CH501 Venetian Filigree Italian Chandelier', isCover: true },
+      { url: '/categories/italian-chandelier.webp', alt: 'LH-CH501 Venetian Filigree Italian Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 880mm, Height: 780mm',
@@ -514,7 +514,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/modern-chandelier.jpg', alt: 'LH-CH601 Sputnik Brass Geometric Modern Chandelier', isCover: true },
+      { url: '/categories/modern-chandelier.webp', alt: 'LH-CH601 Sputnik Brass Geometric Modern Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 820mm, Drop: 600mm',
@@ -546,7 +546,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/antic-chandelier.jpg', alt: 'LH-CH701 Heritage Wrought Iron Antique Chandelier', isCover: true },
+      { url: '/categories/antic-chandelier.webp', alt: 'LH-CH701 Heritage Wrought Iron Antique Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 700mm, Height: 750mm',
@@ -578,7 +578,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/fan-chandelier.jpg', alt: 'LH-CH801 Fan Chandelier', isCover: true },
+      { url: '/categories/fan-chandelier.webp', alt: 'LH-CH801 Fan Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Open: 1060mm (42"), Closed: 500mm',
@@ -610,7 +610,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/ceiling-chandelier.jpg', alt: 'LH-CH901 Flush Mount Crystal Ceiling Chandelier', isCover: true },
+      { url: '/categories/ceiling-chandelier.webp', alt: 'LH-CH901 Flush Mount Crystal Ceiling Chandelier', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 500mm, Total Depth: 220mm',
@@ -642,7 +642,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/double-height.jpg', alt: 'LH-DH101 Grand Crystal', isCover: true },
+      { url: '/categories/double-height.webp', alt: 'LH-DH101 Grand Crystal', isCover: true },
     ],
     specifications: {
       dimensions: 'Base Diameter: 800mm, Suspension Drop: 3000mm (10 Feet)',
@@ -674,7 +674,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/modern-chandelier-dh.jpg', alt: 'LH-DH201 Modern Staggered Geometric Rings Double Height', isCover: true },
+      { url: '/categories/modern-chandelier-dh.webp', alt: 'LH-DH201 Modern Staggered Geometric Rings Double Height', isCover: true },
     ],
     specifications: {
       dimensions: 'Largest Ring: 1200mm Dia, Drop: Up to 4000mm',
@@ -706,7 +706,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/dining-table-lamp.jpg', alt: 'LH-DT101 Dining Table Lamp', isCover: true },
+      { url: '/categories/dining-table-lamp.webp', alt: 'LH-DT101 Dining Table Lamp', isCover: true },
     ],
     specifications: {
       dimensions: 'Base Dia: 100mm, Height: 350mm, Top Dia: 110mm',
@@ -738,8 +738,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/products/gate-lamp/lh-920-gate-outdoor-gate-lamp.jpg', alt: 'LH-920 (Gate) Outdoor Gate Lamp', isCover: true },
-      { url: '/products/gate-lamp/lh-920-gate-outdoor-gate-lamp-full.jpg', alt: 'LH-920 (Gate) Outdoor Gate Lamp installed view', isCover: false },
+      { url: '/products/gate-lamp/lh-920-gate-outdoor-gate-lamp.webp', alt: 'LH-920 (Gate) Outdoor Gate Lamp', isCover: true },
+      { url: '/products/gate-lamp/lh-920-gate-outdoor-gate-lamp-full.webp', alt: 'LH-920 (Gate) Outdoor Gate Lamp installed view', isCover: false },
     ],
     specifications: {
       dimensions: '400*200mm',
@@ -764,8 +764,8 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/products/outdoor-wall-lamp/lh-920-wall-outdoor-wall-lamp.jpg', alt: 'LH-920 (Wall) Outdoor Wall Lamp', isCover: true },
-      { url: '/products/outdoor-wall-lamp/lh-920-wall-outdoor-wall-lamp-full.jpg', alt: 'LH-920 (Wall) Outdoor Wall Lamp installed view', isCover: false },
+      { url: '/products/outdoor-wall-lamp/lh-920-wall-outdoor-wall-lamp.webp', alt: 'LH-920 (Wall) Outdoor Wall Lamp', isCover: true },
+      { url: '/products/outdoor-wall-lamp/lh-920-wall-outdoor-wall-lamp-full.webp', alt: 'LH-920 (Wall) Outdoor Wall Lamp installed view', isCover: false },
     ],
     specifications: {
       dimensions: '400*200mm',
@@ -790,7 +790,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/table-lamp.jpg', alt: 'LH-TL101 Marble Lamp', isCover: true },
+      { url: '/categories/table-lamp.webp', alt: 'LH-TL101 Marble Lamp', isCover: true },
     ],
     specifications: {
       dimensions: 'Dome Dia: 320mm, Height: 410mm, Base Dia: 140mm',
@@ -822,7 +822,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/floor-lamp.jpg', alt: 'LH-FL101 Arc Floor Lamp', isCover: true },
+      { url: '/categories/floor-lamp.webp', alt: 'LH-FL101 Arc Floor Lamp', isCover: true },
     ],
     specifications: {
       dimensions: 'Total Height: 2100mm, Arc Reach: 1800mm, Base: 400mm Dia',
@@ -854,7 +854,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: true,
     isPublished: true,
     images: [
-      { url: '/categories/led-filament-bulb.jpg', alt: 'LH-FB101 Filament Bulb', isCover: true },
+      { url: '/categories/led-filament-bulb.webp', alt: 'LH-FB101 Filament Bulb', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 64mm, Length: 142mm',
@@ -886,7 +886,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/hanging-base.jpg', alt: 'LH-SP101 Hanging Base', isCover: true },
+      { url: '/categories/hanging-base.webp', alt: 'LH-SP101 Hanging Base', isCover: true },
     ],
     specifications: {
       dimensions: 'Diameter: 300mm, Depth: 35mm',
@@ -918,7 +918,7 @@ export const MASTER_PRODUCTS = [
     isFeatured: false,
     isPublished: true,
     images: [
-      { url: '/categories/spare-driver.jpg', alt: 'LH-SP201 Spare Driver', isCover: true },
+      { url: '/categories/spare-driver.webp', alt: 'LH-SP201 Spare Driver', isCover: true },
     ],
     specifications: {
       dimensions: '145mm x 48mm x 28mm',

@@ -211,10 +211,10 @@ export const Navbar = () => {
           {/* ── Logo Image Only ── */}
           <Link to="/" className="flex items-center gap-2 group shrink-0" aria-label="Home">
             <img
-              src={settings.logo || '/categories/logo.png'}
+              src={settings.logo || '/categories/logo.webp'}
               onError={(e) => {
                 e.currentTarget.onerror = null;
-                e.currentTarget.src = '/categories/logo.png';
+                e.currentTarget.src = '/categories/logo.webp';
               }}
               alt="Light-Hut"
               className="h-10 sm:h-11 md:h-12 w-auto object-contain transition-transform group-hover:scale-105"
@@ -385,10 +385,10 @@ export const Navbar = () => {
               <div className="flex items-center justify-between px-5 py-4 border-b border-neutral-200 shrink-0">
                 <Link to="/" onClick={closeMobile} className="flex items-center gap-2">
                   <img
-                    src={settings.logo || '/categories/logo.png'}
+                    src={settings.logo || '/categories/logo.webp'}
                     onError={(e) => {
                       e.currentTarget.onerror = null;
-                      e.currentTarget.src = '/categories/logo.png';
+                      e.currentTarget.src = '/categories/logo.webp';
                     }}
                     alt="Light-Hut"
                     className="h-9 sm:h-10 w-auto object-contain"

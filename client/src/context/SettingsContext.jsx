@@ -7,7 +7,7 @@ export const SettingsProvider = ({ children }) => {
   const [settings, setSettings] = useState({
     companyName: 'LIGHT-HUT DECORATIVE SOLUTIONS',
     tagline: 'Luxury Designer Lamps & Premium Home Lighting',
-    logo: '/categories/logo.png',
+    logo: '/categories/logo.webp',
     favicon: '/favicon.svg',
     email: 'lighthutdecorativedlh@gmail.com',
     phone: '',

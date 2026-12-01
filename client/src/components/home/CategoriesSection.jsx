@@ -125,7 +125,7 @@ export const CategoriesSection = ({ section }) => {
                   decoding="async"
                   onError={(e) => {
                     e.currentTarget.onerror = null;
-                    e.currentTarget.src = '/craft-main.jpg';
+                    e.currentTarget.src = '/craft-main.webp';
                   }}
                   alt={category.name}
                   className="w-full h-full object-cover object-center transform group-hover:scale-106 transition-transform duration-700 ease-out"

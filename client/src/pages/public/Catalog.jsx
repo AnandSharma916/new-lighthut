@@ -31,52 +31,52 @@ const CATEGORY_META_HELPER = {
   chandelier: {
     icon: '✨',
     tag: 'Grand Architectural Statements',
-    image: '/categories/chandelier.jpg',
+    image: '/categories/chandelier.webp',
   },
   'pendant-lamp': {
     icon: '🔆',
     tag: 'Sculptural Suspended Pendants',
-    image: '/categories/pendant-lamp.jpg',
+    image: '/categories/pendant-lamp.webp',
   },
   'wall-lamp': {
     icon: '💡',
     tag: 'Architectural Sconces & Grazers',
-    image: '/categories/wall-lamp.jpg',
+    image: '/categories/wall-lamp.webp',
   },
   'double-height': {
     icon: '🏛️',
     tag: 'Monumental High-Ceiling Cascades',
-    image: '/categories/double-height.jpg',
+    image: '/categories/double-height.webp',
   },
   'dining-table-lamp': {
     icon: '🍽️',
     tag: 'Curated Banquet & Island Illumination',
-    image: '/categories/dining-table-lamp.jpg',
+    image: '/categories/dining-table-lamp.webp',
   },
   'outdoor-light': {
     icon: '🌿',
     tag: 'IP65 Weatherproof Luminaires',
-    image: '/categories/outdoor-light.jpg',
+    image: '/categories/outdoor-light.webp',
   },
   'table-lamp': {
     icon: '🪔',
     tag: 'Sculptural Marble & Metal Accents',
-    image: '/categories/table-lamp.jpg',
+    image: '/categories/table-lamp.webp',
   },
   'floor-lamp': {
     icon: '🕯️',
     tag: 'Freestanding Arcs & Reading Columns',
-    image: '/categories/floor-lamp.jpg',
+    image: '/categories/floor-lamp.webp',
   },
   'led-filament-bulb': {
     icon: '💫',
     tag: 'Warm Vintage Edison Filament',
-    image: '/categories/led-filament-bulb.jpg',
+    image: '/categories/led-filament-bulb.webp',
   },
   'spare-part': {
     icon: '🔧',
     tag: 'Architectural Components & Drivers',
-    image: '/categories/spare-part.jpg',
+    image: '/categories/spare-part.webp',
   },
 };
 
@@ -310,7 +310,7 @@ export const Catalog = () => {
         description:
           activeCategoryMeta.description ||
           'Explore our complete portfolio of handcrafted chandeliers, suspended pendants, bi-directional wall sconces, and modular architectural systems.',
-        image: activeCategoryMeta.heroImage || '/showroom-hero-hd.jpg',
+        image: activeCategoryMeta.heroImage || '/showroom-hero-hd.webp',
         total: activeCategoryMeta.total ?? totalProducts,
       };
     }
@@ -321,7 +321,7 @@ export const Catalog = () => {
         tag: 'Complete Lighting Portfolio',
         description:
           'Explore our complete portfolio of handcrafted chandeliers, suspended pendants, bi-directional wall sconces, and modular architectural systems.',
-        image: '/showroom-hero-hd.jpg',
+        image: '/showroom-hero-hd.webp',
         total: allTotal || totalProducts,
       };
     }
@@ -335,7 +335,7 @@ export const Catalog = () => {
         description:
           found.description ||
           'Engineered with museum-grade color rendering, precision optics, and architectural craftsmanship.',
-        image: found.image || '/showroom-hero-hd.jpg',
+        image: found.image || '/showroom-hero-hd.webp',
         total: found.total ?? totalProducts,
       };
     }
@@ -348,7 +348,7 @@ export const Catalog = () => {
           name: sub.name,
           tag: `${cat.name} • Precision Luminaire`,
           description: `Architectural ${sub.name.toLowerCase()} engineered for modern residential and luxury hospitality spaces.`,
-          image: cat.image || '/showroom-hero-hd.jpg',
+          image: cat.image || '/showroom-hero-hd.webp',
           total: sub.count ?? totalProducts,
         };
       }
@@ -358,7 +358,7 @@ export const Catalog = () => {
       name: currentCategory.replace(/-/g, ' ').toUpperCase(),
       tag: 'Architectural Luminaire Series',
       description: 'Engineered with museum-grade color rendering, precision optics, and architectural craftsmanship.',
-      image: '/showroom-hero-hd.jpg',
+      image: '/showroom-hero-hd.webp',
       total: totalProducts,
     };
   }, [activeCategoryMeta, currentCategory, categories, allTotal, totalProducts]);
@@ -1314,7 +1314,7 @@ export const Catalog = () => {
               src={activeCategoryData.image}
               onError={(e) => {
                 e.currentTarget.onerror = null;
-                e.currentTarget.src = '/showroom-hero-hd.jpg';
+                e.currentTarget.src = '/showroom-hero-hd.webp';
               }}
               alt={activeCategoryData.name}
               className="w-full h-full object-cover object-center filter brightness-[1.0] contrast-[1.02] transition-all duration-700"

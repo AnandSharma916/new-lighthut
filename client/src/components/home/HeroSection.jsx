@@ -31,7 +31,7 @@ const DEFAULT_SLIDES = [
     quote: '“Light is the secret sculptor of space.”',
     title: 'Sculptural Chandeliers',
     description: 'Cascading precision crystals & virgin brass for grand atriums and high-ceiling residences.',
-    bgImage: '/hero-chandelier-v2.jpg',
+    bgImage: '/hero-chandelier-v2.webp',
     productName: 'Imperial Grand Chandelier',
     specs: 'K9 Crystal • Dim-to-Warm',
     idealFor: 'Grand Atriums & Living',
@@ -45,7 +45,7 @@ const DEFAULT_SLIDES = [
     quote: '“Sculpting dusk and architectural facades with weatherproof brilliance.”',
     title: 'Architectural Outdoor Luminaires',
     description: 'Heritage gate pillar lanterns, facade wall sconces & landscape pathway lights engineered for luxury villa entrances and grounds.',
-    bgImage: '/hero-outdoor-combined.jpg',
+    bgImage: '/hero-outdoor-combined.webp',
     productName: 'Heritage Pillar & Facade Collection',
     specs: 'IP65 Weatherproof • Antique Brass & Die-Cast',
     idealFor: 'Villa Entrances, Gate Pillars & Pathways',
@@ -59,7 +59,7 @@ const DEFAULT_SLIDES = [
     quote: '“Architecture begins where light touches the void.”',
     title: 'Double-Height Suspensions',
     description: 'Dramatic architectural drops custom engineered up to 6 meters for duplex foyers and stairwells.',
-    bgImage: '/hero-double-height.jpg',
+    bgImage: '/hero-double-height.webp',
     productName: 'Cascading Starlight Void',
     specs: 'Custom 2m–6m Drops',
     idealFor: 'Duplex Foyers & Stairwells',
@@ -73,7 +73,7 @@ const DEFAULT_SLIDES = [
     quote: '“Every shadow tells a quiet story of warmth.”',
     title: 'Sculptural Crystal Sconces',
     description: 'Artisanal perimeter grazing and refractive ambient warmth designed for living rooms, private lounges, and alcoves.',
-    bgImage: '/wall-lamp-banner-v2.jpg',
+    bgImage: '/wall-lamp-banner-v2.webp',
     productName: 'Crystal Radiance Wall Sconces',
     specs: 'Circadian Warm Glow • K9 Optical Crystal',
     idealFor: 'Living Rooms, Bedside & Corridors',
@@ -140,7 +140,7 @@ export const HeroSection = ({ section }) => {
                 src={s.bgImage}
                 onError={(e) => {
                   if (!e.target.src.includes('showroom-hero-hd.jpg')) {
-                    e.target.src = '/showroom-hero-hd.jpg';
+                    e.target.src = '/showroom-hero-hd.webp';
                   }
                 }}
                 alt={s.productName}

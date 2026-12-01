@@ -45,8 +45,8 @@ export const isPlaceholderPhoto = (url = '') => {
     lower.includes('showroom-hero') ||
     lower.includes('double-height.jpg') ||
     lower.includes('default-') ||
-    lower === '/categories/chandelier.jpg' ||
-    lower === '/hero-chandelier.jpg'
+    lower === '/categories/chandelier.webp' ||
+    lower === '/hero-chandelier.webp'
   );
 };
 
@@ -56,16 +56,16 @@ export const isPlaceholderPhoto = (url = '') => {
  */
 export const getFallbackForCategory = (cat = '') => {
   const c = String(cat || '').toLowerCase();
-  if (c.includes('wall')) return '/categories/wall-lamp.jpg';
-  if (c.includes('pendant') || c.includes('hanging')) return '/categories/pendant-lamp.jpg';
-  if (c.includes('table')) return '/categories/table-lamp.jpg';
-  if (c.includes('floor')) return '/categories/floor-lamp.jpg';
-  if (c.includes('outdoor') || c.includes('gate')) return '/categories/outdoor-light.jpg';
-  if (c.includes('dining')) return '/categories/dining-table-lamp.jpg';
-  if (c.includes('bulb') || c.includes('filament')) return '/categories/led-filament-bulb.jpg';
-  if (c.includes('driver')) return '/categories/spare-driver.jpg';
-  if (c.includes('base') || c.includes('spare')) return '/categories/hanging-base.jpg';
-  if (c.includes('chandelier')) return '/categories/chandelier.jpg';
+  if (c.includes('wall')) return '/categories/wall-lamp.webp';
+  if (c.includes('pendant') || c.includes('hanging')) return '/categories/pendant-lamp.webp';
+  if (c.includes('table')) return '/categories/table-lamp.webp';
+  if (c.includes('floor')) return '/categories/floor-lamp.webp';
+  if (c.includes('outdoor') || c.includes('gate')) return '/categories/outdoor-light.webp';
+  if (c.includes('dining')) return '/categories/dining-table-lamp.webp';
+  if (c.includes('bulb') || c.includes('filament')) return '/categories/led-filament-bulb.webp';
+  if (c.includes('driver')) return '/categories/spare-driver.webp';
+  if (c.includes('base') || c.includes('spare')) return '/categories/hanging-base.webp';
+  if (c.includes('chandelier')) return '/categories/chandelier.webp';
   return NEUTRAL_FALLBACK_IMAGE;
 };
 

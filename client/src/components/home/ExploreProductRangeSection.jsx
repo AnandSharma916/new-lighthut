@@ -5,16 +5,16 @@ import { NEUTRAL_FALLBACK_IMAGE } from '../../utils/imageCompressor';
 
 // Tailored high-definition photography for each of the 10 lighting categories
 const CATEGORY_IMAGE_MAP = {
-  'wall-lamp': '/home/wall-lh-503w.jpg',
-  'pendant-lamp': '/home/pendant-lh-842.jpg',
-  'chandelier': '/categories/chandelier.jpg',
-  'double-height': '/categories/double-height.jpg',
-  'dining-table-lamp': '/categories/dining-table-lamp.jpg',
-  'outdoor-light': '/home/outdoor-lh-9023.jpg',
-  'table-lamp': '/categories/table-lamp.jpg',
-  'floor-lamp': '/categories/floor-lamp.jpg',
-  'led-filament-bulb': '/categories/led-filament-bulb.jpg',
-  'spare-part': '/categories/spare-part.jpg',
+  'wall-lamp': '/home/wall-lh-503w.webp',
+  'pendant-lamp': '/home/pendant-lh-842.webp',
+  'chandelier': '/categories/chandelier.webp',
+  'double-height': '/categories/double-height.webp',
+  'dining-table-lamp': '/categories/dining-table-lamp.webp',
+  'outdoor-light': '/home/outdoor-lh-9023.webp',
+  'table-lamp': '/categories/table-lamp.webp',
+  'floor-lamp': '/categories/floor-lamp.webp',
+  'led-filament-bulb': '/categories/led-filament-bulb.webp',
+  'spare-part': '/categories/spare-part.webp',
 };
 
 export const ExploreProductRangeSection = ({ section }) => {

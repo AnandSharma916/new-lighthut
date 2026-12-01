@@ -17,7 +17,7 @@ export const CTASection = ({ section }) => {
       {/* Background Architectural Wall with Glowing Sconces & Climbing Ivy */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <img
-          src="/above-footer-bg.jpg"
+          src="/above-footer-bg.webp"
           loading="lazy"
           decoding="async"
           alt="Architectural Lighting Wall"

@@ -11,7 +11,7 @@ const CURATED_SPACES = [
     title: 'Master Canopy Bed Suite',
     category: 'Bedside Pendants & Warm Grazers',
     link: '/catalog?category=pendant-lamp',
-    image: '/home/pendant-lh-380.jpg',
+    image: '/home/pendant-lh-380.webp',
     tag: 'Bedroom Sanctuary',
   },
   {
@@ -19,7 +19,7 @@ const CURATED_SPACES = [
     title: 'Modern Fluted Wood Lounge',
     category: 'Linear Sconces & Cove Illumination',
     link: '/catalog?category=wall-lamp',
-    image: '/home/wall-lh-3441wl.jpg',
+    image: '/home/wall-lh-3441wl.webp',
     tag: 'Living Architecture',
   },
   {
@@ -27,7 +27,7 @@ const CURATED_SPACES = [
     title: 'Contemporary Minimalist Salon',
     category: 'Sculptural Arc Floor Luminaire',
     link: '/catalog?category=floor-lamp',
-    image: '/categories/floor-lamp.jpg',
+    image: '/categories/floor-lamp.webp',
     tag: 'Artisan Study',
   },
   {
@@ -35,7 +35,7 @@ const CURATED_SPACES = [
     title: 'Warm Hospitality Dining Room',
     category: 'Clustered Borosilicate Glass Drops',
     link: '/catalog?category=pendant-lamp',
-    image: '/home/pendant-lh-2635.jpg',
+    image: '/home/pendant-lh-2635.webp',
     tag: 'Culinary Pavilion',
   },
   {
@@ -43,7 +43,7 @@ const CURATED_SPACES = [
     title: 'Double-Height Grand Villa',
     category: 'Monumental Crystal Cascade Winch',
     link: '/catalog?category=double-height',
-    image: '/categories/double-height.jpg',
+    image: '/categories/double-height.webp',
     tag: 'Grand Atrium',
   },
   {
@@ -51,7 +51,7 @@ const CURATED_SPACES = [
     title: 'Architectural Facade & Terrace',
     category: 'IP65 Weatherproof Marine Grazers',
     link: '/catalog?category=outdoor-light',
-    image: '/home/outdoor-lh-2150wl.jpg',
+    image: '/home/outdoor-lh-2150wl.webp',
     tag: 'Exterior Facade',
   },
   {
@@ -59,7 +59,7 @@ const CURATED_SPACES = [
     title: 'Executive Library & Reading Suite',
     category: 'Solid Italian Marble Task Lamp',
     link: '/catalog?category=table-lamp',
-    image: '/banner-study.jpg',
+    image: '/banner-study.webp',
     tag: 'Private Salon',
   },
   {
@@ -67,7 +67,7 @@ const CURATED_SPACES = [
     title: 'Penthouse Dining & Sunset View',
     category: 'Fluted Glass Clusters & Spun Brass',
     link: '/catalog?category=dining-table-lamp',
-    image: '/categories/dining-table-lamp.jpg',
+    image: '/categories/dining-table-lamp.webp',
     tag: 'Bespoke Dining',
   },
 ];
@@ -300,7 +300,7 @@ export const CuratedSpacesLookbook = ({ section }) => {
           >
             {/* Background Photography */}
             <img
-              src="/banner-empire.jpg"
+              src="/banner-empire.webp"
               alt="Empire Collection - Architectural Living"
               className="w-full h-full object-cover object-center transform group-hover:scale-108 transition-transform duration-1000 ease-out filter brightness-100 contrast-[1.02]"
               loading="eager"
@@ -327,7 +327,7 @@ export const CuratedSpacesLookbook = ({ section }) => {
           >
             {/* Background Photography with Warm Lighting Ambience */}
             <img
-              src="/banner-amalfi.jpg"
+              src="/banner-amalfi.webp"
               alt="Vita Amalfi - Intimate Ambient Illumination"
               className="w-full h-full object-cover object-center transform group-hover:scale-108 transition-transform duration-1000 ease-out filter brightness-100 contrast-[1.02]"
               loading="eager"
@@ -426,7 +426,7 @@ export const CuratedSpacesLookbook = ({ section }) => {
                     src={space.image}
                     draggable={false}
                     onError={(e) => {
-                      e.target.src = '/craft-main.jpg';
+                      e.target.src = '/craft-main.webp';
                     }}
                     alt={space.title}
                     className="w-full h-full object-cover object-center transform group-hover:scale-106 transition-transform duration-700 ease-out pointer-events-none select-none"

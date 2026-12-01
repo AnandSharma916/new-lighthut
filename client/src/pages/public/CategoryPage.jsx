@@ -9,44 +9,44 @@ import { MASTER_PRODUCTS } from '../../data/catalogData';
 import { PRODUCT_CATEGORIES_DATA } from '../../components/common/CascadingCategoryDropdown';
 
 const CATEGORY_BANNER_MAP = {
-  chandelier: '/hero-chandelier.jpg',
-  'classic-chandelier': '/hero-chandelier.jpg',
-  'led-chandelier': '/hero-chandelier.jpg',
-  'e14-chandelier': '/categories/chandelier.jpg',
-  'profile-chandelier': '/hero-chandelier.jpg',
-  'glass-chandelier': '/hero-chandelier.jpg',
-  'italian-chandelier': '/categories/chandelier.jpg',
-  'modern-chandelier': '/hero-chandelier.jpg',
-  'antic-chandelier': '/categories/chandelier.jpg',
-  'antique-chandelier': '/categories/chandelier.jpg',
-  'fan-chandelier': '/hero-chandelier.jpg',
-  'ceiling-chandelier': '/categories/chandelier.jpg',
-  'celling-chandelier': '/categories/chandelier.jpg',
-  'double-height': '/hero-double-height.jpg',
-  'crystal-chandelier': '/hero-double-height.jpg',
-  'modern-chandelier-dh': '/hero-double-height.jpg',
-  'modern-double-height-chandelier': '/hero-double-height.jpg',
-  'pendant-lamp': '/hero-pendant.jpg',
-  'led-hanging-lamp': '/hero-pendant.jpg',
-  'classic-hanging-lamp': '/categories/pendant-lamp.jpg',
-  'led-profile-pendant': '/hero-pendant.jpg',
-  pendant: '/hero-pendant.jpg',
-  'wall-lamp': '/hero-wall-lamp.jpg',
-  'led-wall-lamp': '/hero-wall-lamp.jpg',
-  'classic-wall-lamp': '/categories/wall-lamp.jpg',
-  wall: '/hero-wall-lamp.jpg',
-  'outdoor-light': '/hero-outdoor.jpg',
-  'gate-lamp': '/hero-outdoor.jpg',
-  'outdoor-wall-lamp': '/categories/outdoor-light.jpg',
-  'outdoor-hanging-lamp': '/categories/outdoor-light.jpg',
-  outdoor: '/hero-outdoor.jpg',
-  'table-lamp': '/banner-bedroom.jpg',
-  'dining-table-lamp': '/banner-amalfi.jpg',
-  'floor-lamp': '/banner-study.jpg',
-  'spare-part': '/craft-main.jpg',
-  'hanging-base': '/craft-main.jpg',
-  'spare-driver': '/craft-main.jpg',
-  'led-filament-bulb': '/craft-detail.jpg',
+  chandelier: '/hero-chandelier.webp',
+  'classic-chandelier': '/hero-chandelier.webp',
+  'led-chandelier': '/hero-chandelier.webp',
+  'e14-chandelier': '/categories/chandelier.webp',
+  'profile-chandelier': '/hero-chandelier.webp',
+  'glass-chandelier': '/hero-chandelier.webp',
+  'italian-chandelier': '/categories/chandelier.webp',
+  'modern-chandelier': '/hero-chandelier.webp',
+  'antic-chandelier': '/categories/chandelier.webp',
+  'antique-chandelier': '/categories/chandelier.webp',
+  'fan-chandelier': '/hero-chandelier.webp',
+  'ceiling-chandelier': '/categories/chandelier.webp',
+  'celling-chandelier': '/categories/chandelier.webp',
+  'double-height': '/hero-double-height.webp',
+  'crystal-chandelier': '/hero-double-height.webp',
+  'modern-chandelier-dh': '/hero-double-height.webp',
+  'modern-double-height-chandelier': '/hero-double-height.webp',
+  'pendant-lamp': '/hero-pendant.webp',
+  'led-hanging-lamp': '/hero-pendant.webp',
+  'classic-hanging-lamp': '/categories/pendant-lamp.webp',
+  'led-profile-pendant': '/hero-pendant.webp',
+  pendant: '/hero-pendant.webp',
+  'wall-lamp': '/hero-wall-lamp.webp',
+  'led-wall-lamp': '/hero-wall-lamp.webp',
+  'classic-wall-lamp': '/categories/wall-lamp.webp',
+  wall: '/hero-wall-lamp.webp',
+  'outdoor-light': '/hero-outdoor.webp',
+  'gate-lamp': '/hero-outdoor.webp',
+  'outdoor-wall-lamp': '/categories/outdoor-light.webp',
+  'outdoor-hanging-lamp': '/categories/outdoor-light.webp',
+  outdoor: '/hero-outdoor.webp',
+  'table-lamp': '/banner-bedroom.webp',
+  'dining-table-lamp': '/banner-amalfi.webp',
+  'floor-lamp': '/banner-study.webp',
+  'spare-part': '/craft-main.webp',
+  'hanging-base': '/craft-main.webp',
+  'spare-driver': '/craft-main.webp',
+  'led-filament-bulb': '/craft-detail.webp',
 };
 
 export const CategoryPage = () => {
@@ -144,9 +144,9 @@ export const CategoryPage = () => {
     })) || [],
     previewGallery: [
       { url: `/categories/${slug}.jpg`, title: 'Studio Primary Specimen' },
-      { url: '/hero-chandelier.jpg', title: 'Grand Foyer Installation' },
-      { url: '/craft-detail.jpg', title: 'Precision Craftsmanship' },
-      { url: '/banner-amalfi.jpg', title: 'Evening Warm Glow' },
+      { url: '/hero-chandelier.webp', title: 'Grand Foyer Installation' },
+      { url: '/craft-detail.webp', title: 'Precision Craftsmanship' },
+      { url: '/banner-amalfi.webp', title: 'Evening Warm Glow' },
     ],
   };
 
@@ -174,7 +174,7 @@ export const CategoryPage = () => {
     CATEGORY_BANNER_MAP[slug] ||
     CATEGORY_BANNER_MAP[category?.slug] ||
     (category?.image && !category.image.includes('unsplash') ? category.image : null) ||
-    '/hero-chandelier.jpg';
+    '/hero-chandelier.webp';
 
   return (
     <div className="pt-24 pb-20 bg-[#f8fafc] min-h-screen text-neutral-900">
@@ -185,7 +185,7 @@ export const CategoryPage = () => {
             src={bannerImage}
             onError={(e) => {
               e.currentTarget.onerror = null;
-              e.currentTarget.src = '/hero-chandelier.jpg';
+              e.currentTarget.src = '/hero-chandelier.webp';
             }}
             alt={category.name}
             className="w-full h-full object-cover object-center filter brightness-105 contrast-105"
