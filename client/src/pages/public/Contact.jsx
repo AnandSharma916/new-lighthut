@@ -127,8 +127,6 @@ export const Contact = () => {
                     <strong className="text-neutral-900 block mb-0.5 uppercase tracking-wide text-[11px]">Showroom Address</strong>
                     <p className="text-neutral-700 leading-relaxed font-normal">
                       <span className="font-bold text-neutral-900 font-calibri tracking-wide text-xs">M/S <LightHut /> DECORATIVE SOLUTIONS</span><br />
-                      4B/27, Upper floor, Opp Govt School Gate no-02<br />
-                      Devki Nandan road, Lighting market<br />
                       Tilak Nagar, New Delhi - 110018
                     </p>
                   </div>
@@ -152,10 +150,8 @@ export const Contact = () => {
                   <div>
                     <strong className="text-neutral-900 block mb-0.5 uppercase tracking-wide text-[11px]">Works Address</strong>
                     <p className="text-neutral-700 leading-relaxed font-normal">
-                      <span className="font-bold text-neutral-900 font-calibri tracking-wide text-xs">M/S <LightHut /> DECORATIVE SOLUTIONS</span><br />
-                      C37/4, Lawrence Road, Industrial Area<br />
-                      New Delhi - 110035<br />
-                      <span className="text-neutral-500 text-[11px]">(Near Metro Station Kanhaiya Nagar)</span>
+                      <span className="font-bold text-neutral-900 font-calibri tracking-wide text-xs"><LightHut /> DECORATIVE SOLUTIONS</span><br />
+                      New Delhi - 110035
                     </p>
                   </div>
                   <a
@@ -344,7 +340,7 @@ export const Contact = () => {
                   </a>
                 </div>
                 <p className="text-xs text-neutral-600 leading-relaxed">
-                  {settings?.address || '4B/27, Upper floor, Opp Govt School Gate no-02, Devki Nandan road, Lighting market, Tilak Nagar, New Delhi - 110018'}
+                  {settings?.address || 'Tilak Nagar, New Delhi - 110018'}
                 </p>
               </div>
 
@@ -388,7 +384,7 @@ export const Contact = () => {
                   </a>
                 </div>
                 <p className="text-xs text-neutral-600 leading-relaxed min-h-[36px]">
-                  {settings?.worksAddress || 'C37/4, Lawrence Road, Industrial Area, New Delhi - 110035 (Near Metro Station Kanhaiya Nagar)'}
+                  {settings?.worksAddress || 'New Delhi - 110035'}
                 </p>
               </div>
 

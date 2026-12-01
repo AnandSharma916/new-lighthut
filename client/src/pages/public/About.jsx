@@ -479,7 +479,7 @@ export const About = () => {
               Government Registrations & Official Certifications
             </h2>
             <p className="text-sm text-neutral-600 leading-relaxed font-normal">
-              M/S <LightHut /> DECORATIVE SOLUTIONS is a fully verified, legally registered enterprise certified by the Government of India for 100% statutory compliance, transparent B2B GST tax credit (ITC), and Ministry of MSME industrial recognition.
+              <LightHut /> DECORATIVE SOLUTIONS is a fully verified, legally registered enterprise certified by the Government of India for 100% statutory compliance, transparent B2B GST tax credit (ITC), and Ministry of MSME industrial recognition.
             </p>
           </div>
 
@@ -547,7 +547,7 @@ export const About = () => {
                     <div className="flex justify-between items-center">
                       <span className="text-neutral-500 font-sans">Legal Name:</span>
                       <span className="font-bold text-neutral-900 font-calibri text-right text-xs">
-                        M/S <LightHut /> DECORATIVE SOLUTIONS
+                        <LightHut /> DECORATIVE SOLUTIONS
                       </span>
                     </div>
                     <div className="flex justify-between items-center">
@@ -793,7 +793,7 @@ export const About = () => {
                   Statutory Certified Document • Government of India
                 </span>
                 <span className="text-neutral-700 font-calibri font-bold text-xs">
-                  M/S <LightHut /> DECORATIVE SOLUTIONS
+                  <LightHut /> DECORATIVE SOLUTIONS
                 </span>
               </div>
             </motion.div>

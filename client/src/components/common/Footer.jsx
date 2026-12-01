@@ -215,10 +215,6 @@ export const Footer = () => {
                         <strong className="block text-white font-bold text-xs group-hover/addr:text-red-300 transition-colors font-calibri tracking-wide">
                           M/S <LightHut className="text-white" /> DECORATIVE SOLUTIONS
                         </strong>
-                        <span className="text-neutral-300">4B/27, Upper floor, Opp Govt School Gate no-02</span>
-                        <br />
-                        <span className="text-neutral-300">Devki Nandan road, Lighting market</span>
-                        <br />
                         <span className="text-neutral-300">Tilak Nagar, New Delhi - 110018</span>
                         <span className="block text-[11px] text-[#DC2626] font-medium mt-1">
                           View Showroom on Google Maps ↗
@@ -241,11 +237,10 @@ export const Footer = () => {
                     >
                       <MapPin className="w-4 h-4 text-neutral-500 group-hover/addr:text-[#DC2626] transition-colors shrink-0 mt-0.5" />
                       <div className="leading-relaxed text-xs">
-                        <span className="text-neutral-300">C37/4, Lawrence Road, Industrial Area</span>
-                        <br />
+                        <strong className="block text-white font-bold text-xs group-hover/addr:text-red-300 transition-colors font-calibri tracking-wide">
+                          <LightHut className="text-white" /> DECORATIVE SOLUTIONS
+                        </strong>
                         <span className="text-neutral-300">New Delhi - 110035</span>
-                        <br />
-                        <span className="text-neutral-400 text-[11px]">(Near Metro Station Kanhaiya Nagar)</span>
                         <span className="block text-[11px] text-neutral-400 hover:text-[#DC2626] font-medium mt-1">
                           View Works on Google Maps ↗
                         </span>
@@ -323,7 +318,7 @@ export const Footer = () => {
         <div className="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-[13px] font-medium tracking-wide">
           
           <div className="text-neutral-400 text-center sm:text-left font-calibri">
-            © 2026 M/S <LightHut className="text-neutral-200" /> Decorative Solutions. All Rights Reserved.
+            © 2026 <LightHut className="text-neutral-200" /> Decorative Solutions. All Rights Reserved.
           </div>
 
           <div className="flex items-center gap-3">
