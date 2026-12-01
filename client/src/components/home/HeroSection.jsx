@@ -17,7 +17,7 @@ const DEFAULT_SLIDES = [
     quote: '“Experience light in its purest architectural dimension.”',
     title: 'Flagship Design Studio',
     description: 'Inspect physical luminaires, evaluate chromatic warmth (Ra > 95) & collaborate with our lighting team in person.',
-    bgImage: '/showroom-hero-hd.jpg',
+    bgImage: '/showroom-hero-hd.webp',
     productName: 'Lighting Experience Studio',
     specs: 'Live CCT Displays • Custom Advisory',
     idealFor: 'Architects & Interior Designers',
