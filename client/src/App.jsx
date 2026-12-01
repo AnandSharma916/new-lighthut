@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useParams, useLocation } from 'react-router-dom';
 
 // Context Providers
@@ -55,6 +55,23 @@ const PageLoader = () => (
 );
 
 function App() {
+  useEffect(() => {
+    const prefetchPublicRoutes = () => {
+      import('./pages/public/Catalog');
+      import('./pages/public/ProductDetail');
+      import('./pages/public/Projects');
+      import('./pages/public/About');
+      import('./pages/public/Contact');
+    };
+
+    if ('requestIdleCallback' in window) {
+      const id = window.requestIdleCallback(prefetchPublicRoutes, { timeout: 2500 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const timer = setTimeout(prefetchPublicRoutes, 1500);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <ErrorBoundary>
       <ToastProvider>
