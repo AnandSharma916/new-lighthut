@@ -1204,14 +1204,14 @@ const seedAll = async (isStandalone = false) => {
     // 5. Seed Site Settings
     console.log('[Seed] Seeding site-wide settings...');
     await SiteSettings.create({
-      companyName: 'M/S LIGHT-HUT DECORATIVE SOLUTIONS',
+      companyName: 'LIGHT-HUT DECORATIVE SOLUTIONS',
       tagline: 'Premium Decorative Lighting for Every Space',
       logo: '',
       favicon: '/favicon.svg',
       email: 'lighthutdecorativedlh@gmail.com',
-      address: '4B/27, Upper floor, Opp Govt School Gate no-02, Devki Nandan road, Lighting market, Tilak Nagar, New Delhi - 110018',
-      showroomAddress: '4B/27, Upper floor, Opp Govt School Gate no-02, Devki Nandan road, Lighting market, Tilak Nagar, New Delhi - 110018',
-      worksAddress: 'C37/4, LAWRENCE ROAD, INDUSTRIAL AREA, NEW DELHI -110035 (Near Metro Station Kanhaiya Nagar)',
+      address: 'Tilak Nagar, New Delhi - 110018',
+      showroomAddress: 'Tilak Nagar, New Delhi - 110018',
+      worksAddress: 'New Delhi - 110035',
       mapUrl: 'https://www.google.com/maps/place//@28.6394399,77.0974272,17.01z/data=!4m6!1m5!3m4!2zMjjCsDM4JzIyLjAiTiA3N8KwMDYnMDAuMCJF!8m2!3d28.6394482!4d77.1000061?hl=en',
       mapEmbedUrl: 'https://maps.google.com/maps?q=28.6394482,77.1000061&hl=en&z=17&output=embed',
       worksMapUrl: 'https://maps.google.com/maps?q=28.678613662719727%2C77.15131378173828&z=17&hl=en',
