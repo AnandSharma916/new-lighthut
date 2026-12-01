@@ -35,6 +35,8 @@ export const Footer = () => {
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/above-footer-bg.jpg"
+            loading="lazy"
+            decoding="async"
             onError={(e) => {
               e.target.src = '/showroom-hero-hd.jpg';
             }}
