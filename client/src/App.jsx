@@ -62,6 +62,8 @@ function App() {
       import('./pages/public/Projects');
       import('./pages/public/About');
       import('./pages/public/Contact');
+      fetch('/api/categories', { priority: 'low' }).catch(() => {});
+      fetch('/api/catalog?page=1&limit=12', { priority: 'low' }).catch(() => {});
     };
 
     if ('requestIdleCallback' in window) {
