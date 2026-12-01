@@ -519,7 +519,7 @@ export const ProductDetail = () => {
 
   <div class="layout-grid">
     <div class="image-container">
-      <img id="main-spec-img" src="${fullImageUrl}" alt="${product.name}" />
+      <img loading="lazy" decoding="async" id="main-spec-img" src="${fullImageUrl}" alt="${product.name}" />
     </div>
 
     <div class="info-container">
@@ -610,7 +610,7 @@ export const ProductDetail = () => {
       {/* ── ARCHITECTURAL PRODUCT TOP HERO BANNER (Crystal Clear & Bright) ── */}
       <div className="relative overflow-hidden bg-neutral-900 border-b border-neutral-800 min-h-[220px] sm:min-h-[280px] flex items-center">
         <div className="absolute inset-0 z-0">
-          <img
+          <img loading="lazy" decoding="async"
             src={
               CATEGORY_BANNER_MAP[catKey] ||
               currentImage?.url ||
@@ -709,7 +709,7 @@ export const ProductDetail = () => {
                   : 'border-neutral-200 hover:border-neutral-300'
               }`}
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src={currentImage.url}
                 onError={(e) => {
                   e.currentTarget.onerror = null;
@@ -821,7 +821,7 @@ export const ProductDetail = () => {
                         : 'border-neutral-200 hover:border-neutral-400 opacity-75 hover:opacity-100'
                     }`}
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={img.url}
                       onError={(e) => {
                         e.currentTarget.onerror = null;
@@ -988,7 +988,7 @@ export const ProductDetail = () => {
                 }}
                 className="group relative h-72 rounded-2xl overflow-hidden border border-neutral-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-zoom-in bg-neutral-100"
               >
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.url}
                   onError={(e) => {
                     e.currentTarget.onerror = null;
@@ -1040,7 +1040,7 @@ export const ProductDetail = () => {
                 className="group rounded-2xl overflow-hidden border border-neutral-200/90 bg-white shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col"
               >
                 <div className="relative aspect-[16/10] overflow-hidden bg-neutral-100">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={proj.image}
                     alt={proj.title}
                     className="w-full h-full object-cover object-center group-hover:scale-106 transition-transform duration-600"
@@ -1225,7 +1225,7 @@ export const ProductDetail = () => {
                       selectedImageIndex === i ? 'border-[#DC2626] scale-105' : 'border-white/20 opacity-50 hover:opacity-100'
                     }`}
                   >
-                    <img src={img.url} alt={`Thumb ${i + 1}`} className="w-full h-full object-cover" />
+                    <img loading="lazy" decoding="async" src={img.url} alt={`Thumb ${i + 1}`} className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>
