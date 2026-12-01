@@ -422,7 +422,7 @@ export const CuratedSpacesLookbook = ({ section }) => {
                   className="group relative block aspect-[3/4] w-full overflow-hidden bg-neutral-900 shadow-sm shine-on-hover transform hover:-translate-y-1 transition-all duration-500 rounded-[2px]"
                 >
                   {/* Space Image */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={space.image}
                     draggable={false}
                     onError={(e) => {

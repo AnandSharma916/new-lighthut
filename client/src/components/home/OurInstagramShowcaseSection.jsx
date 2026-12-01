@@ -587,7 +587,7 @@ export const OurInstagramShowcaseSection = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2">
                 <div className="relative aspect-[4/5] bg-black">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={selectedPost.image}
                     alt={selectedPost.caption}
                     className="w-full h-full object-contain object-center"

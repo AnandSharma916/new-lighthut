@@ -198,7 +198,7 @@ export const OurWorkShowcaseSection = () => {
                 onClick={() => setSelectedItem(item)}
                 className="group relative w-[160px] sm:w-[210px] md:w-[245px] aspect-[9/14] rounded-sm sm:rounded-md overflow-hidden bg-neutral-100 shadow-[0_2px_8px_rgba(0,0,0,0.06)] hover:shadow-xl cursor-pointer transition-all duration-500 shrink-0 border border-neutral-200/80 hover:-translate-y-1"
               >
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   onError={(e) => {
                     e.target.src = '/categories/double-height.jpg';
@@ -242,7 +242,7 @@ export const OurWorkShowcaseSection = () => {
                 onClick={() => setSelectedItem(item)}
                 className="group relative w-[160px] sm:w-[210px] md:w-[245px] aspect-[9/14] rounded-sm sm:rounded-md overflow-hidden bg-neutral-100 shadow-[0_2px_8px_rgba(0,0,0,0.06)] hover:shadow-xl cursor-pointer transition-all duration-500 shrink-0 border border-neutral-200/80 hover:-translate-y-1"
               >
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   onError={(e) => {
                     e.target.src = '/craft-main.jpg';
@@ -303,7 +303,7 @@ export const OurWorkShowcaseSection = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-3">
                 <div className="md:col-span-2 relative aspect-[4/3] md:aspect-auto max-h-[70vh] bg-black">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={selectedItem.image}
                     alt={selectedItem.title}
                     className="w-full h-full object-cover object-center"

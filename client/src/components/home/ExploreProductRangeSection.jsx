@@ -350,7 +350,7 @@ export const ExploreProductRangeSection = ({ section }) => {
                   }`}
                 >
                   {/* Category Photography */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={imageSrc}
                     onError={(e) => {
                       e.target.src = CATEGORY_IMAGE_MAP[item.slug] || NEUTRAL_FALLBACK_IMAGE;

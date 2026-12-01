@@ -46,7 +46,7 @@ export const AboutSection = ({ section }) => {
           >
             {/* Main Flagship Showroom Image */}
             <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-neutral-900 aspect-[4/3] sm:aspect-[14/11] border border-neutral-200 group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/philosophy-grand-chandelier.jpg"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
@@ -75,7 +75,7 @@ export const AboutSection = ({ section }) => {
               className="absolute -bottom-6 -right-2 sm:-bottom-8 sm:-right-6 w-[54%] sm:w-[50%] rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.25)] border-4 border-white bg-neutral-900 group/detail"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/craft-detail.jpg"
                   onError={(e) => {
                     e.currentTarget.onerror = null;

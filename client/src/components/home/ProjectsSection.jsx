@@ -424,7 +424,7 @@ export const ProjectsSection = () => {
                   <X className="w-5 h-5" />
                 </button>
 
-                <img
+                <img loading="lazy" decoding="async"
                   src={lightboxImage.url}
                   alt={lightboxImage.title}
                   className="w-full max-h-[75vh] object-contain bg-black"
