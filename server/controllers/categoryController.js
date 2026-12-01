@@ -16,7 +16,7 @@ export const getCategories = async (req, res, next) => {
       .populate('productsCount');
 
     if (!isAdmin) {
-      res.set('Cache-Control', 'public, s-maxage=120, stale-while-revalidate=300');
+      res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     }
 
     res.status(200).json({
