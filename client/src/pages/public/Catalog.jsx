@@ -691,28 +691,12 @@ export const Catalog = () => {
       console.warn('[PDF Download] Failed to fetch full product list from API, using fallback:', err);
     }
 
-    // Fallback: If API returned empty or failed, use current loaded products or MASTER_PRODUCTS
+    // Fallback: Use currently loaded database products if pagination batch returned empty
     if (fixtureList.length === 0) {
       if (displayedProducts && displayedProducts.length > 0) {
         fixtureList = [...displayedProducts];
       } else if (products && products.length > 0) {
         fixtureList = [...products];
-      }
-
-      if (currentCategory !== 'all') {
-        const targetCat = currentCategory.toLowerCase();
-        const masterCatMatches = MASTER_PRODUCTS.filter((p) => {
-          const catStr = String(typeof p.category === 'string' ? p.category : p.category?.slug || '').toLowerCase();
-          return catStr === targetCat;
-        });
-
-        if (masterCatMatches.length > fixtureList.length) {
-          fixtureList = masterCatMatches;
-        }
-      }
-
-      if (fixtureList.length === 0) {
-        fixtureList = MASTER_PRODUCTS;
       }
     }
 
