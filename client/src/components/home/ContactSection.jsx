@@ -71,6 +71,7 @@ export const ContactSection = ({ section }) => {
                 <MapPin className="w-4 h-4 text-[#DC2626] shrink-0 mt-0.5" />
                 <div>
                   <span className="text-neutral-900 font-semibold block mb-0.5 uppercase tracking-wide text-[11px]">Showroom Address</span>
+                  <span className="font-bold text-neutral-900 font-calibri tracking-wide text-xs block">M/S Light-Hut DECORATIVE SOLUTIONS</span>
                   <span>{settings.address || 'Tilak Nagar, New Delhi - 110018'}</span>
                   <a
                     href={settings.mapUrl || 'https://www.google.com/maps/place//@28.6394399,77.0974272,17.01z/data=!4m6!1m5!3m4!2zMjjCsDM4JzIyLjAiTiA3N8KwMDYnMDAuMCJF!8m2!3d28.6394482!4d77.1000061?hl=en'}
@@ -88,6 +89,7 @@ export const ContactSection = ({ section }) => {
                 <MapPin className="w-4 h-4 text-[#DC2626] shrink-0 mt-0.5" />
                 <div>
                   <span className="text-neutral-900 font-semibold block mb-0.5 uppercase tracking-wide text-[11px]">Works Address</span>
+                  <span className="font-bold text-neutral-900 font-calibri tracking-wide text-xs block">Light-Hut DECORATIVE SOLUTIONS</span>
                   <span className="block text-neutral-700">{settings?.worksAddress || 'New Delhi - 110035'}</span>
                   <a
                     href={settings?.worksMapUrl || 'https://maps.google.com/maps?q=28.678613662719727%2C77.15131378173828&z=17&hl=en'}
