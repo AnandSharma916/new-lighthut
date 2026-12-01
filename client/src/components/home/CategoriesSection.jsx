@@ -121,6 +121,8 @@ export const CategoriesSection = ({ section }) => {
               <div className="absolute inset-0 z-0 overflow-hidden">
                 <img
                   src={category.image}
+                  loading="lazy"
+                  decoding="async"
                   onError={(e) => {
                     e.currentTarget.onerror = null;
                     e.currentTarget.src = '/craft-main.jpg';

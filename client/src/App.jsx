@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useParams, useLocation } from 'react-router-dom';
 
 // Context Providers
@@ -6,18 +7,18 @@ import { SettingsProvider } from './context/SettingsContext';
 import { AuthProvider } from './context/AuthContext';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 
-// Layouts
+// Layouts (keep PublicLayout eager for instant shell)
 import { PublicLayout } from './layouts/PublicLayout';
-import { AdminLayout } from './components/admin/AdminLayout';
+const AdminLayout = lazy(() => import('./components/admin/AdminLayout').then((m) => ({ default: m.AdminLayout })));
 
-// Public Pages
+// Public Pages (keep Home eager for instant landing)
 import { Home } from './pages/public/Home';
-import { Catalog } from './pages/public/Catalog';
-import { ProductDetail } from './pages/public/ProductDetail';
-import { Projects } from './pages/public/Projects';
-import { About } from './pages/public/About';
-import { Contact } from './pages/public/Contact';
-import { NotFound } from './pages/public/NotFound';
+const Catalog = lazy(() => import('./pages/public/Catalog').then((m) => ({ default: m.Catalog })));
+const ProductDetail = lazy(() => import('./pages/public/ProductDetail').then((m) => ({ default: m.ProductDetail })));
+const Projects = lazy(() => import('./pages/public/Projects').then((m) => ({ default: m.Projects })));
+const About = lazy(() => import('./pages/public/About').then((m) => ({ default: m.About })));
+const Contact = lazy(() => import('./pages/public/Contact').then((m) => ({ default: m.Contact })));
+const NotFound = lazy(() => import('./pages/public/NotFound').then((m) => ({ default: m.NotFound })));
 
 // Helper: Seamlessly redirect category URLs to the main catalog page with query parameters
 function CategoryRedirect() {
@@ -42,16 +43,16 @@ function LegacySlugRedirect() {
   return <Navigate to={`${next}${hash}`} replace />;
 }
 
-// Admin Pages
-import { AdminLogin } from './pages/admin/AdminLogin';
-import { Dashboard } from './pages/admin/Dashboard';
-import { ProductList } from './pages/admin/ProductList';
-import { ProductForm } from './pages/admin/ProductForm';
-import { CategoryManagement } from './pages/admin/CategoryManagement';
-import { HomepageCms } from './pages/admin/HomepageCms';
-import { InquiryList } from './pages/admin/InquiryList';
-import { MediaLibrary } from './pages/admin/MediaLibrary';
-import { SiteSettingsPage } from './pages/admin/SiteSettingsPage';
+// Admin Pages (lazy-loaded so public visitors never download admin bundle)
+const AdminLogin = lazy(() => import('./pages/admin/AdminLogin').then((m) => ({ default: m.AdminLogin })));
+const ProductList = lazy(() => import('./pages/admin/ProductList').then((m) => ({ default: m.ProductList })));
+const ProductForm = lazy(() => import('./pages/admin/ProductForm').then((m) => ({ default: m.ProductForm })));
+
+const PageLoader = () => (
+  <div className="min-h-[60vh] flex items-center justify-center">
+    <div className="w-8 h-8 border-2 border-[#DC2626] border-t-transparent rounded-full animate-spin" />
+  </div>
+);
 
 function App() {
   return (
@@ -61,6 +62,7 @@ function App() {
           <AuthProvider>
             <BrowserRouter>
             <LegacySlugRedirect />
+            <Suspense fallback={<PageLoader />}>
             <Routes>
               {/* Public Storefront Layout */}
               <Route path="/" element={<PublicLayout />}>
@@ -91,6 +93,7 @@ function App() {
                 <Route path="*" element={<Navigate to="/admin/products" replace />} />
               </Route>
             </Routes>
+            </Suspense>
           </BrowserRouter>
         </AuthProvider>
       </SettingsProvider>

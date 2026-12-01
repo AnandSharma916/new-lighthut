@@ -18,9 +18,9 @@ export const CTASection = ({ section }) => {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <img
           src="/above-footer-bg.jpg"
-          alt="Architectural Lighting Wall"
           loading="lazy"
           decoding="async"
+          alt="Architectural Lighting Wall"
           className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.05]"
           loading="lazy"
         />
