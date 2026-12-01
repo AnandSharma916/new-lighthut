@@ -78,8 +78,8 @@ export const compressImageFile = (file, options = {}) => {
   const {
     maxWidth = 1200,
     maxHeight = 1200,
-    quality = 0.82,
-    outputType = 'image/jpeg',
+    quality = 0.85,
+    outputType = 'image/webp',
   } = options;
 
   return new Promise((resolve, reject) => {
@@ -131,7 +131,7 @@ export const compressImageFile = (file, options = {}) => {
           ctx.imageSmoothingQuality = 'high';
           ctx.drawImage(img, 0, 0, width, height);
 
-          const mime = file.type === 'image/png' && file.size < 400 * 1024 ? 'image/png' : outputType;
+          const mime = outputType;
           const dataUrl = canvas.toDataURL(mime, quality);
 
           canvas.toBlob(
@@ -140,7 +140,7 @@ export const compressImageFile = (file, options = {}) => {
                 return resolve({ dataUrl, file, size: file.size });
               }
               const cleanBase = file.name ? file.name.replace(/\.[^/.]+$/, '') : 'product-photo';
-              const ext = mime === 'image/png' ? '.png' : '.jpg';
+              const ext = mime === 'image/webp' ? '.webp' : mime === 'image/png' ? '.png' : '.jpg';
               const compressedFile = new File([blob], `${cleanBase}${ext}`, {
                 type: mime,
                 lastModified: Date.now(),
