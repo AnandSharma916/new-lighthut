@@ -716,6 +716,17 @@ export const Catalog = () => {
       return;
     }
 
+    // Sort fixtureList category-wise & subcategory-wise so PDF groups each category together
+    fixtureList = [...fixtureList].sort((a, b) => {
+      const catA = String(typeof a.category === 'object' ? a.category?.name : a.category || '').toLowerCase();
+      const catB = String(typeof b.category === 'object' ? b.category?.name : b.category || '').toLowerCase();
+      if (catA !== catB) return catA.localeCompare(catB);
+      const subA = String(a.subcategoryName || a.subcategory || '').toLowerCase();
+      const subB = String(b.subcategoryName || b.subcategory || '').toLowerCase();
+      if (subA !== subB) return subA.localeCompare(subB);
+      return String(a.name || '').localeCompare(String(b.name || ''));
+    });
+
     // Single product card HTML builder with accurately calculated savings percentage
     const renderCardHtml = (p, idx) => {
       const priceNum = getProductPrice(p);
@@ -1579,6 +1590,7 @@ export const Catalog = () => {
                 <option value="name_asc">Name (A-Z)</option>
                 <option value="name_desc">Name (Z-A)</option>
                 <option value="sku_asc">SKU Order</option>
+                <option value="category_asc">Category Wise</option>
               </select>
             </div>
           </div>
