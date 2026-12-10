@@ -68,9 +68,9 @@ export const SearchModal = ({ isOpen, onClose }) => {
     navigate(`/catalog?search=${encodeURIComponent(q)}`);
   };
 
+  if (!isOpen) return null;
+
   return (
-    <AnimatePresence>
-      {isOpen && (
         <div className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-20 px-3 sm:px-4">
           {/* Backdrop */}
           <motion.div
@@ -196,7 +196,5 @@ export const SearchModal = ({ isOpen, onClose }) => {
             </div>
           </motion.div>
         </div>
-      )}
-    </AnimatePresence>
   );
 };
