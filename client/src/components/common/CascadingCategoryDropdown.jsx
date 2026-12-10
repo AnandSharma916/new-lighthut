@@ -138,6 +138,12 @@ export const PRODUCT_CATEGORIES_DATA = [
         image: '/categories/ceiling-chandelier.webp',
         desc: 'Semi-Flush Mount Centerpieces',
       },
+      {
+        name: 'Oval Chandelier',
+        slug: 'oval-chandelier',
+        image: '/categories/modern-chandelier.webp',
+        desc: 'Architectural Oval & Elliptical Centerpieces',
+      },
     ],
     previewGallery: [
       { url: '/categories/chandelier.webp', title: 'LH-CH101 Multi-Tier Ring Chandelier', link: '/catalog?category=chandelier' },
@@ -294,6 +300,52 @@ export const PRODUCT_CATEGORIES_DATA = [
       { url: '/categories/spare-driver.webp', title: 'Constant Current LED Driver', link: '/catalog?category=spare-part' },
       { url: '/categories/hanging-base.webp', title: 'Telescopic Mounting Canopy', link: '/catalog?category=spare-part' },
       { url: '/categories/spare-driver.webp', title: 'Electronic Power Supply Unit', link: '/catalog?category=spare-part' },
+    ],
+  },
+
+  // 11) INDIAN (MII)
+  {
+    name: 'INDIAN (MII)',
+    slug: 'indian-mii',
+    icon: '🇮🇳',
+    count: 5,
+    sub: [
+      {
+        name: 'Gate Lamp',
+        slug: 'mii-gate-lamp',
+        image: '/categories/gate-lamp.webp',
+        desc: 'Make in India Architectural Gate Pillars',
+      },
+      {
+        name: 'Outdoor Wall Lamp',
+        slug: 'mii-outdoor-wall-lamp',
+        image: '/categories/outdoor-light.webp',
+        desc: 'Make in India Weatherproof Wall Sconces',
+      },
+      {
+        name: 'Outdoor Hanging Lamp',
+        slug: 'mii-outdoor-hanging-lamp',
+        image: '/categories/outdoor-light.webp',
+        desc: 'Make in India Exterior Hanging Lanterns',
+      },
+      {
+        name: 'Hanging Lights',
+        slug: 'mii-hanging-lights',
+        image: '/categories/pendant-lamp.webp',
+        desc: 'Make in India Designer Hanging Lights',
+      },
+      {
+        name: 'Wall Lights',
+        slug: 'mii-wall-lights',
+        image: '/categories/wall-lamp.webp',
+        desc: 'Make in India Interior Wall Lights',
+      },
+    ],
+    previewGallery: [
+      { url: '/categories/gate-lamp.webp', title: 'MII Gate Lamp', link: '/catalog?category=indian-mii&sub=mii-gate-lamp' },
+      { url: '/categories/outdoor-light.webp', title: 'MII Outdoor Wall Lamp', link: '/catalog?category=indian-mii&sub=mii-outdoor-wall-lamp' },
+      { url: '/categories/pendant-lamp.webp', title: 'MII Hanging Lights', link: '/catalog?category=indian-mii&sub=mii-hanging-lights' },
+      { url: '/categories/wall-lamp.webp', title: 'MII Wall Lights', link: '/catalog?category=indian-mii&sub=mii-wall-lights' },
     ],
   },
 ];

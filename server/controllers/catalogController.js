@@ -152,6 +152,12 @@ export const CATALOG_CATEGORY_GROUPS = [
         image: '/categories/ceiling-chandelier.jpg',
         desc: 'Semi-Flush Mount Centerpieces',
       },
+      {
+        name: 'Oval Chandelier',
+        slug: 'oval-chandelier',
+        image: '/categories/modern-chandelier.jpg',
+        desc: 'Architectural Oval & Elliptical Centerpieces',
+      },
     ],
     previewGallery: [
       { url: '/categories/chandelier.jpg', title: 'LH-CH101 Multi-Tier Ring Chandelier', link: '/catalog?category=chandelier' },
@@ -324,6 +330,52 @@ export const CATALOG_CATEGORY_GROUPS = [
       { url: '/categories/spare-driver.jpg', title: 'Electronic Power Supply Unit', link: '/catalog?category=spare-part' },
     ],
   },
+  {
+    name: 'INDIAN (MII)',
+    slug: 'indian-mii',
+    icon: '🇮🇳',
+    tag: 'Make in India Architectural Lighting',
+    description: 'Precision-crafted Make in India (MII) architectural luminaires for exterior and interior spaces.',
+    image: '/categories/gate-lamp.jpg',
+    subcategories: [
+      {
+        name: 'Gate Lamp',
+        slug: 'mii-gate-lamp',
+        image: '/categories/gate-lamp.jpg',
+        desc: 'Make in India Architectural Gate Pillars',
+      },
+      {
+        name: 'Outdoor Wall Lamp',
+        slug: 'mii-outdoor-wall-lamp',
+        image: '/categories/outdoor-light.jpg',
+        desc: 'Make in India Weatherproof Wall Sconces',
+      },
+      {
+        name: 'Outdoor Hanging Lamp',
+        slug: 'mii-outdoor-hanging-lamp',
+        image: '/categories/outdoor-light.jpg',
+        desc: 'Make in India Exterior Hanging Lanterns',
+      },
+      {
+        name: 'Hanging Lights',
+        slug: 'mii-hanging-lights',
+        image: '/categories/pendant-lamp.jpg',
+        desc: 'Make in India Designer Hanging Lights',
+      },
+      {
+        name: 'Wall Lights',
+        slug: 'mii-wall-lights',
+        image: '/categories/wall-lamp.jpg',
+        desc: 'Make in India Interior Wall Lights',
+      },
+    ],
+    previewGallery: [
+      { url: '/categories/gate-lamp.jpg', title: 'MII Gate Lamp', link: '/catalog?category=indian-mii&sub=mii-gate-lamp' },
+      { url: '/categories/outdoor-light.jpg', title: 'MII Outdoor Wall Lamp', link: '/catalog?category=indian-mii&sub=mii-outdoor-wall-lamp' },
+      { url: '/categories/pendant-lamp.jpg', title: 'MII Hanging Lights', link: '/catalog?category=indian-mii&sub=mii-hanging-lights' },
+      { url: '/categories/wall-lamp.jpg', title: 'MII Wall Lights', link: '/catalog?category=indian-mii&sub=mii-wall-lights' },
+    ],
+  },
 ];
 
 /**
@@ -363,7 +415,8 @@ function resolveCategorySlugs(categoryQuery) {
         'profile-chandelier',
         'e14-chandelier',
         'fan-chandelier',
-        'ceiling-chandelier'
+        'ceiling-chandelier',
+        'oval-chandelier'
       );
     }
     return [...new Set(slugs)];

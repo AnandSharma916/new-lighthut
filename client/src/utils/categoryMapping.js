@@ -10,6 +10,12 @@ export const STANDALONE_PARENT_MAP = {
   'modern-chandelier': { parentSlug: 'chandelier', subcategory: 'modern-chandelier', subcategoryName: 'Modern Chandelier' },
   'fan-chandelier': { parentSlug: 'chandelier', subcategory: 'fan-chandelier', subcategoryName: 'Fan Chandelier' },
   'ceiling-chandelier': { parentSlug: 'chandelier', subcategory: 'ceiling-chandelier', subcategoryName: 'Ceiling Chandelier' },
+  'oval-chandelier': { parentSlug: 'chandelier', subcategory: 'oval-chandelier', subcategoryName: 'Oval Chandelier' },
+  'mii-gate-lamp': { parentSlug: 'indian-mii', subcategory: 'mii-gate-lamp', subcategoryName: 'Gate Lamp' },
+  'mii-outdoor-wall-lamp': { parentSlug: 'indian-mii', subcategory: 'mii-outdoor-wall-lamp', subcategoryName: 'Outdoor Wall Lamp' },
+  'mii-outdoor-hanging-lamp': { parentSlug: 'indian-mii', subcategory: 'mii-outdoor-hanging-lamp', subcategoryName: 'Outdoor Hanging Lamp' },
+  'mii-hanging-lights': { parentSlug: 'indian-mii', subcategory: 'mii-hanging-lights', subcategoryName: 'Hanging Lights' },
+  'mii-wall-lights': { parentSlug: 'indian-mii', subcategory: 'mii-wall-lights', subcategoryName: 'Wall Lights' },
   'crystal-chandelier': { parentSlug: 'double-height', subcategory: 'crystal-chandelier', subcategoryName: 'Crystal Chandelier' },
   'modern-chandelier-dh': { parentSlug: 'double-height', subcategory: 'modern-chandelier-dh', subcategoryName: 'Modern Chandelier' },
   'modern-double-height-chandelier': { parentSlug: 'double-height', subcategory: 'modern-chandelier-dh', subcategoryName: 'Modern Chandelier' },
@@ -36,6 +42,7 @@ export const MASTER_CATEGORY_SLUGS = [
   'floor-lamp',
   'led-filament-bulb',
   'spare-part',
+  'indian-mii',
 ];
 
 export const resolveCanonicalCategoryAndSub = (categories, rawCategory, rawSubcategory, rawSubcategoryName, productName = '', productSku = '') => {
