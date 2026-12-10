@@ -89,8 +89,27 @@ const initDB = async () => {
 
     // Auto-sync subcategories, icon, and tag into existing Category records in MongoDB
     for (const group of CATALOG_CATEGORY_GROUPS) {
-      const cat = await Category.findOne({ slug: group.slug });
-      if (cat) {
+      let cat = await Category.findOne({ slug: group.slug });
+      if (!cat) {
+        cat = await Category.create({
+          name: group.name,
+          slug: group.slug,
+          icon: group.icon || '💡',
+          tag: group.tag || '',
+          description: group.description || '',
+          image: group.image || '',
+          isActive: true,
+          subcategories: (group.subcategories || []).map((sub, idx) => ({
+            name: sub.name,
+            slug: sub.slug,
+            image: sub.image || group.image,
+            desc: sub.desc || '',
+            sortOrder: idx,
+            isActive: true,
+          })),
+        });
+        console.log(`[Server] Created missing category: ${group.name} (${group.slug})`);
+      } else {
         let changed = false;
         if (!cat.icon || cat.icon === '💡') {
           cat.icon = group.icon;
