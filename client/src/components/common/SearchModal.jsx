@@ -48,13 +48,16 @@ export const SearchModal = ({ isOpen, onClose }) => {
   }, [searchTerm]);
 
   const handleSelectProduct = (slug) => {
+    setSearchTerm('');
     onClose();
     navigate(`/product/${slug}`);
   };
 
   const handleViewAll = () => {
+    const q = searchTerm;
+    setSearchTerm('');
     onClose();
-    navigate(`/catalog?search=${encodeURIComponent(searchTerm)}`);
+    navigate(`/catalog?search=${encodeURIComponent(q)}`);
   };
 
   return (
