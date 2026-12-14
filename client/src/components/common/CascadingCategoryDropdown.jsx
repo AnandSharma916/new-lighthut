@@ -441,11 +441,10 @@ export const CascadingCategoryDropdown = ({ onClose, className = '' }) => {
               <Link
                 to={`/catalog?category=${cat.slug}`}
                 onClick={onClose}
-                className={`group/item flex items-center justify-between px-2.5 py-1.5 rounded-xl text-xs font-medium transition-all duration-150 ${
-                  isHovered
+                className={`group/item flex items-center justify-between px-2.5 py-1.5 rounded-xl text-xs font-medium transition-all duration-150 ${isHovered
                     ? 'bg-neutral-900 text-white pl-3 shadow-xs'
                     : 'text-neutral-700 hover:bg-neutral-100/90 hover:text-neutral-950 hover:pl-3'
-                }`}
+                  }`}
               >
                 <div className="flex items-center gap-2 min-w-0">
                   <span className="text-xs shrink-0">{cat.icon}</span>
@@ -455,22 +454,10 @@ export const CascadingCategoryDropdown = ({ onClose, className = '' }) => {
                 </div>
 
                 <div className="flex items-center gap-1.5 shrink-0 ml-1">
-                  {count > 0 && (
-                    <span
-                      className={`text-[10px] font-mono px-1.5 py-0.2 rounded-md ${
-                        isHovered
-                          ? 'bg-white/20 text-white font-bold'
-                          : 'bg-neutral-100 text-neutral-500 font-semibold'
-                      }`}
-                    >
-                      {count}
-                    </span>
-                  )}
                   {hasSub && (
                     <ChevronRight
-                      className={`w-3.5 h-3.5 transition-transform shrink-0 ${
-                        isHovered ? 'translate-x-0.5 text-[#DC2626]' : 'text-neutral-300'
-                      }`}
+                      className={`w-3.5 h-3.5 transition-transform shrink-0 ${isHovered ? 'translate-x-0.5 text-[#DC2626]' : 'text-neutral-300'
+                        }`}
                     />
                   )}
                 </div>
@@ -505,31 +492,31 @@ export const CascadingCategoryDropdown = ({ onClose, className = '' }) => {
 
               {/* Clean Subcategory List */}
               {activeSubs.length > 0 && (
-              <div className="space-y-0.5">
-                {activeSubs.map((subItem) => {
-                  const subCount = subItem.productCount ?? subItem.count ?? 0;
-                  return (
-                    <Link
-                      key={subItem.slug}
-                      to={`/catalog?category=${activeCategory.slug}&sub=${subItem.slug}`}
-                      onClick={onClose}
-                      className="group/sub flex items-center justify-between px-2.5 py-1.5 rounded-xl text-xs font-medium text-neutral-700 hover:text-[#DC2626] hover:bg-red-50/80 transition-all duration-150"
-                    >
-                      <span className="truncate group-hover/sub:translate-x-0.5 transition-transform duration-150">
-                        {subItem.name}
-                      </span>
-                      <div className="flex items-center gap-1 shrink-0">
-                        {subCount > 0 && (
-                          <span className="text-[9.5px] px-1.5 py-0.5 rounded bg-neutral-100 text-neutral-500 group-hover/sub:bg-red-100 group-hover/sub:text-[#DC2626] font-mono">
-                            {subCount}
-                          </span>
-                        )}
-                        <ChevronRight className="w-3.5 h-3.5 text-neutral-300 group-hover/sub:text-[#DC2626] group-hover/sub:translate-x-0.5 transition-all shrink-0" />
-                      </div>
-                    </Link>
-                  );
-                })}
-              </div>
+                <div className="space-y-0.5">
+                  {activeSubs.map((subItem) => {
+                    const subCount = subItem.productCount ?? subItem.count ?? 0;
+                    return (
+                      <Link
+                        key={subItem.slug}
+                        to={`/catalog?category=${activeCategory.slug}&sub=${subItem.slug}`}
+                        onClick={onClose}
+                        className="group/sub flex items-center justify-between px-2.5 py-1.5 rounded-xl text-xs font-medium text-neutral-700 hover:text-[#DC2626] hover:bg-red-50/80 transition-all duration-150"
+                      >
+                        <span className="truncate group-hover/sub:translate-x-0.5 transition-transform duration-150">
+                          {subItem.name}
+                        </span>
+                        <div className="flex items-center gap-1 shrink-0">
+                          {subCount > 0 && (
+                            <span className="text-[9.5px] px-1.5 py-0.5 rounded bg-neutral-100 text-neutral-500 group-hover/sub:bg-red-100 group-hover/sub:text-[#DC2626] font-mono">
+                              {subCount}
+                            </span>
+                          )}
+                          <ChevronRight className="w-3.5 h-3.5 text-neutral-300 group-hover/sub:text-[#DC2626] group-hover/sub:translate-x-0.5 transition-all shrink-0" />
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
               )}
             </div>
 
