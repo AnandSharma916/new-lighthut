@@ -383,9 +383,12 @@ export const CascadingCategoryDropdown = ({ onClose, className = '' }) => {
       try {
         const res = await catalogService.getCatalogDropdown();
         if (isMounted && res?.categories && res.categories.length > 0) {
-          setCategoriesList(res.categories);
+          const apiSlugs = new Set(res.categories.map((c) => c.slug));
+          const missingStatic = PRODUCT_CATEGORIES_DATA.filter((c) => !apiSlugs.has(c.slug));
+          const merged = [...res.categories, ...missingStatic];
+          setCategoriesList(merged);
           setActiveCategory((prev) =>
-            res.categories.find((c) => c.slug === prev?.slug) || res.categories[0]
+            merged.find((c) => c.slug === prev?.slug) || merged[0]
           );
         }
       } catch (err) {
