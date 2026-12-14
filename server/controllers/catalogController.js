@@ -750,8 +750,14 @@ export const getCatalog = async (req, res, next) => {
         subConditions.push({ subcategory: /crystal-chandelier/i });
         subConditions.push({ subcategoryName: /crystal/i });
         subConditions.push({ name: /crystal/i });
-        const crystalCats = await Category.find({ slug: 'crystal-chandelier' }).select('_id');
-        crystalCats.forEach(cc => subConditions.push({ category: cc._id }));
+        const crystalCats = await Category.find({ slug: { $in: ['crystal-chandelier', 'double-height'] } }).select('_id slug');
+        crystalCats.forEach((cc) => {
+          if (cc.slug === 'double-height') {
+            subConditions.push({ category: cc._id, subcategory: { $in: ['', null] } });
+          } else {
+            subConditions.push({ category: cc._id });
+          }
+        });
       }
 
       if (matchingSubCat) {
