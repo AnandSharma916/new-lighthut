@@ -485,9 +485,6 @@ export const CascadingCategoryDropdown = ({ onClose, className = '' }) => {
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[#DC2626] truncate">
                   {activeSubs.length > 0 ? `${activeCategory.name} Types` : activeCategory.name}
                 </span>
-                <span className="text-[10px] text-neutral-400 font-mono">
-                  {activeSubs.length > 0 ? activeSubs.length : activeCategory.productCount ?? activeCategory.count ?? ''}
-                </span>
               </div>
 
               {/* Clean Subcategory List */}
