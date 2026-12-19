@@ -39,16 +39,16 @@ export const Footer = () => {
               e.target.src = '/showroom-hero-hd.webp';
             }}
             alt="Architectural Lighting Wall"
-            className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.05]"
+            className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.05]"
             loading="lazy"
           />
           {/* Subtle gradient vignette to blend into black footer */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-black/50 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/20 pointer-events-none" />
         </div>
 
         {/* Central Frosted Glassmorphism Card */}
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[28px] sm:rounded-[36px] bg-white/[0.10] backdrop-blur-[24px] -webkit-backdrop-blur-[24px] border border-white/25 p-8 sm:p-12 lg:p-14 shadow-[0_24px_60px_rgba(0,0,0,0.5)] flex flex-col gap-8 transition-all duration-300">
+          <div className="rounded-[28px] sm:rounded-[36px] bg-black/25 backdrop-blur-[6px] border border-white/30 p-8 sm:p-12 lg:p-14 shadow-[0_24px_60px_rgba(0,0,0,0.45)] flex flex-col gap-8 transition-all duration-300">
             
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 sm:gap-10">
               {/* Left: Brand Logo & Typography */}
@@ -103,7 +103,7 @@ export const Footer = () => {
           2. MAIN FOOTER: 4 DIVIDER-SEPARATED COLUMNS
           (Pitch black with gold column top accents)
       ════════════════════════════════════════════════════════ */}
-      <div className="relative z-10 bg-black pt-16 sm:pt-20 pb-16 sm:pb-20 border-t border-neutral-900">
+      <div className="relative z-10 bg-black pt-16 sm:pt-20 pb-16 sm:pb-20 border-t border-white/25">
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-12">
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 divide-y md:divide-y-0 md:divide-x divide-neutral-800/80">
