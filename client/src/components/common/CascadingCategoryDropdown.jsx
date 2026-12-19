@@ -313,7 +313,7 @@ export const PRODUCT_CATEGORIES_DATA = [
       {
         name: 'Gate Lamp',
         slug: 'mii-gate-lamp',
-        image: '/categories/gate-lamp.webp',
+        image: '/categories/outdoor-light.webp',
         desc: 'Make in India Architectural Gate Pillars',
       },
       {
@@ -342,7 +342,7 @@ export const PRODUCT_CATEGORIES_DATA = [
       },
     ],
     previewGallery: [
-      { url: '/categories/gate-lamp.webp', title: 'MII Gate Lamp', link: '/catalog?category=indian-mii&sub=mii-gate-lamp' },
+      { url: '/categories/outdoor-light.webp', title: 'MII Gate Lamp', link: '/catalog?category=indian-mii&sub=mii-gate-lamp' },
       { url: '/categories/outdoor-light.webp', title: 'MII Outdoor Wall Lamp', link: '/catalog?category=indian-mii&sub=mii-outdoor-wall-lamp' },
       { url: '/categories/pendant-lamp.webp', title: 'MII Hanging Lights', link: '/catalog?category=indian-mii&sub=mii-hanging-lights' },
       { url: '/categories/wall-lamp.webp', title: 'MII Wall Lights', link: '/catalog?category=indian-mii&sub=mii-wall-lights' },

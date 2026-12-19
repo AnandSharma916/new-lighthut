@@ -336,12 +336,12 @@ export const CATALOG_CATEGORY_GROUPS = [
     icon: '🇮🇳',
     tag: 'Make in India Architectural Lighting',
     description: 'Precision-crafted Make in India (MII) architectural luminaires for exterior and interior spaces.',
-    image: '/categories/gate-lamp.jpg',
+    image: '/categories/outdoor-light.jpg',
     subcategories: [
       {
         name: 'Gate Lamp',
         slug: 'mii-gate-lamp',
-        image: '/categories/gate-lamp.jpg',
+        image: '/categories/outdoor-light.jpg',
         desc: 'Make in India Architectural Gate Pillars',
       },
       {
@@ -370,7 +370,7 @@ export const CATALOG_CATEGORY_GROUPS = [
       },
     ],
     previewGallery: [
-      { url: '/categories/gate-lamp.jpg', title: 'MII Gate Lamp', link: '/catalog?category=indian-mii&sub=mii-gate-lamp' },
+      { url: '/categories/outdoor-light.jpg', title: 'MII Gate Lamp', link: '/catalog?category=indian-mii&sub=mii-gate-lamp' },
       { url: '/categories/outdoor-light.jpg', title: 'MII Outdoor Wall Lamp', link: '/catalog?category=indian-mii&sub=mii-outdoor-wall-lamp' },
       { url: '/categories/pendant-lamp.jpg', title: 'MII Hanging Lights', link: '/catalog?category=indian-mii&sub=mii-hanging-lights' },
       { url: '/categories/wall-lamp.jpg', title: 'MII Wall Lights', link: '/catalog?category=indian-mii&sub=mii-wall-lights' },

@@ -39,16 +39,16 @@ export const Footer = () => {
               e.target.src = '/showroom-hero-hd.webp';
             }}
             alt="Architectural Lighting Wall"
-            className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.05]"
+            className="w-full h-full object-cover object-center filter brightness-[1.0] contrast-[1.06]"
             loading="lazy"
           />
           {/* Subtle gradient vignette to blend into black footer */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/20 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/15 pointer-events-none" />
         </div>
 
         {/* Central Frosted Glassmorphism Card */}
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[28px] sm:rounded-[36px] bg-black/25 backdrop-blur-[6px] border border-white/30 p-8 sm:p-12 lg:p-14 shadow-[0_24px_60px_rgba(0,0,0,0.45)] flex flex-col gap-8 transition-all duration-300">
+          <div className="rounded-[28px] sm:rounded-[36px] bg-black/20 backdrop-blur-[2px] border border-white/30 p-8 sm:p-12 lg:p-14 shadow-[0_24px_60px_rgba(0,0,0,0.45)] flex flex-col gap-8 transition-all duration-300">
             
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 sm:gap-10">
               {/* Left: Brand Logo & Typography */}
