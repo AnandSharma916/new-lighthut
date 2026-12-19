@@ -317,8 +317,20 @@ export const Footer = () => {
       <div className="bg-[#090A0D] text-neutral-400 py-4 px-4 sm:px-8 lg:px-12 border-t border-white/10">
         <div className="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-[13px] font-medium tracking-wide">
           
-          <div className="text-neutral-400 text-center sm:text-left font-calibri">
-            © 2026 <LightHut className="text-neutral-200" /> Decorative Solutions. All Rights Reserved.
+          <div className="text-neutral-400 text-center sm:text-left font-calibri flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+            <span>© 2026 <LightHut className="text-neutral-200" /> Decorative Solutions. All Rights Reserved.</span>
+            <span className="hidden sm:inline text-neutral-600">|</span>
+            <span>
+              Designed by{' '}
+              <a
+                href="https://promopact.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white hover:text-[#DC2626] font-semibold underline underline-offset-4 transition-colors"
+              >
+                Promopact
+              </a>
+            </span>
           </div>
 
           <div className="flex items-center gap-3">
