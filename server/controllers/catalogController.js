@@ -976,12 +976,17 @@ export const getCatalog = async (req, res, next) => {
             const subMatch = categorySlugToCountMap[subSlug] || 0;
             const subDirectCount = subcategoryCountMap[subSlug] || 0;
             let subCount = subDirectCount + subMatch;
+            let extraStandalone = subMatch;
             if (subSlug === 'antique-chandelier' || subSlug === 'antic-chandelier') {
               const aliasSlug = subSlug === 'antique-chandelier' ? 'antic-chandelier' : 'antique-chandelier';
-              subCount += (categorySlugToCountMap[aliasSlug] || 0) + (subcategoryCountMap[aliasSlug] || 0);
+              const aliasMatch = categorySlugToCountMap[aliasSlug] || 0;
+              subCount += aliasMatch + (subcategoryCountMap[aliasSlug] || 0);
+              extraStandalone += aliasMatch;
             }
-            
-            groupTotal += subCount;
+
+            // Only add standalone-category products so products with both parent category
+            // and subcategory are never double-counted in groupTotal
+            groupTotal += extraStandalone;
 
             return {
               name: sub.name,
