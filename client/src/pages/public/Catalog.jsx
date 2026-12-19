@@ -23,7 +23,7 @@ import { catalogService, productService } from '../../services/api';
 import { ProductCard, getCategoryDefaultCover } from '../../components/catalog/ProductCard';
 import { useSettings } from '../../context/SettingsContext';
 import { CascadingCategoryDropdown, PRODUCT_CATEGORIES_DATA } from '../../components/common/CascadingCategoryDropdown';
-import { MASTER_CATEGORIES, MASTER_PRODUCTS } from '../../data/catalogData';
+import { MASTER_CATEGORIES } from '../../data/catalogData';
 import { NEUTRAL_FALLBACK_IMAGE } from '../../utils/imageCompressor';
 
 // Curated Category Metadata & Icons Helper
