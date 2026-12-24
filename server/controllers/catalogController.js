@@ -935,6 +935,7 @@ export const getCatalog = async (req, res, next) => {
         Product.countDocuments({ isPublished: true }),
         Product.aggregate([
           { $match: { isPublished: true, category: { $ne: null } } },
+          { $project: { category: 1, isFeatured: 1, createdAt: 1 } },
           { $sort: { isFeatured: -1, createdAt: -1 } },
           { $group: { _id: '$category', sampleId: { $first: '$_id' } } },
         ]).allowDiskUse(true),
