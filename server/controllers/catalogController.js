@@ -933,6 +933,11 @@ export const getCatalog = async (req, res, next) => {
           { $group: { _id: '$subcategory', count: { $sum: 1 } } },
         ]).allowDiskUse(true),
         Product.countDocuments({ isPublished: true }),
+        Product.aggregate([
+          { $match: { isPublished: true, category: { $ne: null } } },
+          { $sort: { isFeatured: -1, createdAt: -1 } },
+          { $group: { _id: '$category', sampleId: { $first: '$_id' } } },
+        ]).allowDiskUse(true),
       ]);
 
       // 10. Calculate Real-Time Product Counts Per Category & Subcategory
@@ -957,6 +962,16 @@ export const getCatalog = async (req, res, next) => {
         categoryIdToSlugMap[idStr] = cat.slug;
         const count = countMap[idStr] || 0;
         categorySlugToCountMap[cat.slug] = count;
+      });
+
+      const sampleImageByCatSlug = {};
+      (sampleProductAggregate || []).forEach((item) => {
+        if (item._id && item.sampleId) {
+          const slug = categoryIdToSlugMap[item._id.toString()];
+          if (slug) {
+            sampleImageByCatSlug[slug] = `/api/products/${item.sampleId}/image/cover`;
+          }
+        }
       });
 
       // Compute parent family totals strictly for the 10 master architectural categories
@@ -999,6 +1014,17 @@ export const getCatalog = async (req, res, next) => {
             };
           });
 
+        let groupCoverImage = sampleImageByCatSlug[group.slug] || '';
+        if (!groupCoverImage) {
+          for (const sub of rawSubs) {
+            const subSlug = (sub.slug || '').toLowerCase();
+            if (sampleImageByCatSlug[subSlug]) {
+              groupCoverImage = sampleImageByCatSlug[subSlug];
+              break;
+            }
+          }
+        }
+
         return {
           id: dbMatch?._id ? dbMatch._id.toString() : group.slug,
           _id: dbMatch?._id ? dbMatch._id.toString() : group.slug,
@@ -1007,7 +1033,7 @@ export const getCatalog = async (req, res, next) => {
           icon: group.icon || '💡',
           tag: group.tag || '',
           description: group.description || dbMatch?.description || '',
-          image: group.image || dbMatch?.image || '/categories/wall-lamp.jpg',
+          image: groupCoverImage || group.image || dbMatch?.image || '/categories/wall-lamp.jpg',
           total: groupTotal,
           productCount: groupTotal,
           count: groupTotal,
