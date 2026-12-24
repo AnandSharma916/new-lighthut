@@ -912,8 +912,8 @@ export const getCatalog = async (req, res, next) => {
           .lean(),
       ]);
     } else {
-      let allCategoriesInDb, productCountAggregate, subcategoryCountAggregate;
-      [totalMatching, rawProducts, allCategoriesInDb, productCountAggregate, subcategoryCountAggregate, allPublishedTotal] = await Promise.all([
+      let allCategoriesInDb, productCountAggregate, subcategoryCountAggregate, sampleProductAggregate;
+      [totalMatching, rawProducts, allCategoriesInDb, productCountAggregate, subcategoryCountAggregate, allPublishedTotal, sampleProductAggregate] = await Promise.all([
         Product.countDocuments(query),
         Product.find(query)
           .select({ 'images.url': 0 })
