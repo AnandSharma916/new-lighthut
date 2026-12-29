@@ -1,6 +1,7 @@
 import Product from '../models/Product.js';
 import Category from '../models/Category.js';
 import { slugify } from '../utils/slugify.js';
+import { buildWallLampConditions, isWallLampType } from '../utils/wallLampFilter.js';
 import { clearCatalogCache, getCachedQueryResult, setCachedQueryResult } from '../utils/catalogCache.js';
 
 const CATEGORY_FAMILY_MAP = {
@@ -132,7 +133,10 @@ export const getProducts = async (req, res, next) => {
         { subcategory: new RegExp(`^${cleanSub}$`, 'i') },
         { subcategoryName: new RegExp(`^${cleanSub}$`, 'i') },
       ];
-      if (targetSub.includes('wall')) {
+      if (isWallLampType(targetSub)) {
+        // Exact type only: a broad /wall/ match mixes LED and classic lamps
+        subConditions.splice(0, subConditions.length, ...(await buildWallLampConditions(targetSub, Category)));
+      } else if (targetSub.includes('wall')) {
         subConditions.push({ subcategory: /wall/i });
         subConditions.push({ subcategoryName: /wall/i });
       } else if (targetSub.includes('gate')) {

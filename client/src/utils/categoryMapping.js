@@ -129,3 +129,15 @@ export const resolveCanonicalCategoryAndSub = (categories, rawCategory, rawSubca
 
   return { categoryId, subcategory, subcategoryName };
 };
+
+export const isWallLampType = (sub) => sub === 'led-wall-lamp' || sub === 'classic-wall-lamp';
+
+// Which wall lamp type a product belongs to: its own subcategory wins, then its category,
+// then its name. Keep in step with server/utils/wallLampFilter.js.
+export const getWallLampType = (p) => {
+  const sub = String(p.subcategory || p.subCategory || '').trim().toLowerCase().replace(/[\s_]+/g, '-');
+  if (sub && sub !== 'wall' && sub !== 'wall-lamp') return sub;
+  const cat = String(typeof p.category === 'string' ? p.category : p.category?.slug || '').toLowerCase();
+  if (isWallLampType(cat)) return cat;
+  return /\bled\b/i.test(p.name || '') ? 'led-wall-lamp' : 'classic-wall-lamp';
+};

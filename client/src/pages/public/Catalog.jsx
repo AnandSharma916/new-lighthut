@@ -25,6 +25,7 @@ import { useSettings } from '../../context/SettingsContext';
 import { CascadingCategoryDropdown, PRODUCT_CATEGORIES_DATA } from '../../components/common/CascadingCategoryDropdown';
 import { MASTER_CATEGORIES } from '../../data/catalogData';
 import { NEUTRAL_FALLBACK_IMAGE } from '../../utils/imageCompressor';
+import { getWallLampType, isWallLampType } from '../../utils/categoryMapping';
 
 // Curated Category Metadata & Icons Helper
 const CATEGORY_META_HELPER = {
@@ -221,6 +222,9 @@ export const Catalog = () => {
   const displayedProducts = useMemo(() => {
     if (!currentSub) return products;
     const target = currentSub.toLowerCase();
+    if (isWallLampType(target)) {
+      return products.filter((p) => getWallLampType(p) === target);
+    }
     const isAntique = target.includes('antic') || target.includes('antique');
     const isLedChandelier = target === 'led-chandelier' || target === 'led chandelier';
     const isClassicChandelier = target.includes('classic');
@@ -410,6 +414,7 @@ export const Catalog = () => {
     const n = String(p.name || '').toLowerCase();
     const sl = String(p.slug || '').toLowerCase();
     const target = String(subSlug).toLowerCase();
+    if (isWallLampType(target)) return getWallLampType(p) === target;
 
     if (target.includes('antic') || target.includes('antique')) {
       return (

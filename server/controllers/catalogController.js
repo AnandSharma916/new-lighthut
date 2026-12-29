@@ -1,6 +1,7 @@
 import Product from '../models/Product.js';
 import Category from '../models/Category.js';
 import { STANDALONE_SUBCAT_MAP } from './productController.js';
+import { buildWallLampConditions, isWallLampType } from '../utils/wallLampFilter.js';
 import {
   getCachedCategoriesMetadata,
   setCachedCategoriesMetadata,
@@ -653,7 +654,10 @@ export const getCatalog = async (req, res, next) => {
       subConditions.push({ subcategory: new RegExp(`^${cleanSub}$`, 'i') });
       subConditions.push({ subcategoryName: new RegExp(`^${cleanSub}$`, 'i') });
 
-      if (targetSub.includes('wall')) {
+      if (isWallLampType(targetSub)) {
+        // Exact type only: a broad /wall/ match mixes LED and classic lamps
+        subConditions.splice(0, subConditions.length, ...(await buildWallLampConditions(targetSub, Category)));
+      } else if (targetSub.includes('wall')) {
         subConditions.push({ subcategory: /wall/i });
         subConditions.push({ subcategoryName: /wall/i });
       } else if (targetSub.includes('gate')) {
@@ -760,7 +764,7 @@ export const getCatalog = async (req, res, next) => {
         });
       }
 
-      if (matchingSubCat) {
+      if (matchingSubCat && !isWallLampType(targetSub)) {
         subConditions.push({ category: matchingSubCat._id });
       }
 
