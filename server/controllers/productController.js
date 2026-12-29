@@ -1,7 +1,6 @@
 import Product from '../models/Product.js';
 import Category from '../models/Category.js';
 import { slugify } from '../utils/slugify.js';
-import { sendPlaceholderImage } from '../utils/placeholderImage.js';
 import { buildWallLampConditions, isWallLampType } from '../utils/wallLampFilter.js';
 import { clearCatalogCache, getCachedQueryResult, setCachedQueryResult } from '../utils/catalogCache.js';
 
@@ -501,7 +500,7 @@ export const getProductImage = async (req, res, next) => {
     }
 
     if (!imgUrl) {
-      return sendPlaceholderImage(res);
+      return res.redirect('/showroom-hero-hd.jpg');
     }
 
     // If it's already an external or static file path (e.g. /products/...)
@@ -513,7 +512,7 @@ export const getProductImage = async (req, res, next) => {
     // Base64 data URL
     const matches = imgUrl.match(/^data:([a-zA-Z0-9]+\/[a-zA-Z0-9-.+]+);base64,(.+)$/);
     if (!matches) {
-      return sendPlaceholderImage(res);
+      return res.redirect('/showroom-hero-hd.jpg');
     }
 
     const contentType = matches[1];
@@ -523,7 +522,7 @@ export const getProductImage = async (req, res, next) => {
     res.set('Cache-Control', 'public, max-age=31536000, immutable');
     res.send(imageBuffer);
   } catch (err) {
-    sendPlaceholderImage(res);
+    res.redirect('/showroom-hero-hd.jpg');
   }
 };
 
